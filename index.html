@@ -139,6 +139,7 @@ kbd{display:inline-block;font:600 14px/1 Kanit,Tahoma,sans-serif;background:var(
 <section><h2>เซ็ต 4 แบบและจุดเป้า</h2><p>เฉยๆ คือบอลสูง หน้าคือบอลเร็ว หลังคือบอลหลัง ลงคือบอลพุ่ง เซ็ตให้ตรงวงเขียว ลูกตบถัดไปแรงขึ้น 15%</p></section>
 <section><h2>พลังทีม</h2><p>รับลูกแรงแล้วพลังลด ยิ่งกดรับตรงจังหวะยิ่งเจ็บน้อย เพอร์เฟกต์ไม่เสียเลย ถ้าหมดหลอดจะรับแตกกระเด็น</p></section>
 <section><h2>บล็อกและปะทะ</h2><p>โดดชิดเน็ตคือบล็อกเอง ค้างให้เข้าช่วงแดงจะบล็อกสูงขึ้น ถ้าบล็อกเจอไม้ตายจะปะทะกัน กดปุ่มตบย้ำๆ หรือสลับกับปุ่มเซ็ต ตามจังหวะไฟบนจอก็ชนะ</p></section>
+<section><h2>ตบสวน</h2><p>ลูกตบแรงกับลูกเสิร์ฟต้องรับหรือบล็อกก่อน ตบสวนกลับทันทีได้เฉพาะลูกหยอด ลูกลอยข้ามมา หรือลูกที่อีกฝั่งตบพลาดตบเบา ถ้าสวนได้จะมีคำว่า สวนได้! ขึ้นบนหัว</p></section>
 <section><h2>ไม้ตายและท่าคู่</h2><p>เกจเต็มแล้วกดปุ่มไม้ตาย ตอนเสิร์ฟจะเป็นเสิร์ฟไม้ตาย ถ้าตัวเซ็ตใช้ไม้ตายแล้วตัวตบใช้ต่อทันที จะเป็นท่าคู่แรงกว่าเดิม 30%</p></section>
 <section><h2>แรงก์ UR</h2><p>พราว ALL NEW สุพิทย์ ราตรี ซู่วว อ้วนวิชัย อรัญญา จาร์ยเก๋ ท่าของตัว UR คนทั่วไปบล็อกไม่อยู่ แต่ตัว UR ด้วยกันรับได้ทุกครั้ง และถ้าเจอกันที่เน็ตจะเป็น UR ปะทะ UR แลกกับเกจไม้ตายที่เต็มช้ากว่าตัวอื่น ถ้าฝั่งโน้นมีราตรีตั้งท่ารออยู่ (วงแดงรอบตัว) ให้หยอดแทนตบ</p></section>
 <section><h2>โคลอสเซียม</h2><p>ทำแต้มได้คือผ่านด่าน โดนทำแต้มเสียหัวใจ 1 ดวง หัวใจติดตัวไปจนจบรัน ทุก 2 ด่านเลือกพลัง 1 ใน 3 ใบ ทุก 5 ด่านเป็นบอส ถ้าโดนล็อกขาให้รัวปุ่ม ออกกลางทางแล้วกลับมาเล่นต่อได้</p></section>
@@ -223,7 +224,7 @@ html:not(.ph) :is(#pl,#xSet,#pOk){display:none}
 #net input{font:inherit;color:inherit;border:0;border-radius:6px;background:#0b0813;height:48px;padding:0 12px;width:100%;-webkit-user-select:text;user-select:text}#net input::placeholder{color:#8d83a3}
 .nh{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}.nh h2{font:italic 800 34px/1.1 Kanit,Tahoma,sans-serif}.nh h2:empty{display:none}
 #nCd{display:flex;align-items:center;gap:10px}#nCd>span{color:var(--soft);font-size:15px;line-height:1.1}#nCn{border:0;background:#0b0813;border-radius:6px;font:800 34px/1 Kanit,Tahoma,sans-serif;letter-spacing:.09em;color:var(--sun);padding:7px 14px 8px;font-variant-numeric:tabular-nums}#nSi{min-height:48px;font-size:20px;padding:0 22px}
-#nPl{display:flex;flex-wrap:wrap;gap:5px 7px;margin-left:auto}#nPl span{background:var(--panel);border-radius:5px;padding:3px 10px;font-size:15px;font-weight:600;line-height:1.35}#nPl span.me{box-shadow:inset 0 0 0 2px var(--sun)}#nPl small{display:block;font-weight:400;font-size:12.5px;color:var(--soft)}
+#nPl{display:flex;flex-wrap:wrap;gap:5px 7px;margin-left:auto}#nPl span{background:var(--panel);border-radius:5px;padding:3px 10px;font-size:15px;font-weight:600;line-height:1.35}.nck{display:flex;justify-content:space-between;gap:14px;margin:0;padding:7px 12px;background:#ffffff12;border-radius:6px;font-size:16px}.nck b{text-align:right}.nck.q0 b{color:#8fe3a1}.nck.q1 b{color:#ffd25a}.nck.q2 b{color:#ff9d8c}.nckv{margin:4px 2px 0;font-size:16.5px;line-height:1.5}#nPl small.lk1{color:#8fe3a1}#nPl small.lk2{color:#ffd25a}#nPl small.lk3{color:#ff9d8c}#nPl span.me{box-shadow:inset 0 0 0 2px var(--sun)}#nPl small{display:block;font-weight:400;font-size:12.5px;color:var(--soft)}
 .nf0{display:flex;align-items:end;gap:9px;max-width:440px}.nf0 label{flex:1;color:var(--soft);font-size:15px}.nf0 input{color:var(--ink);font-size:18px!important;font-weight:600}
 .n2{display:grid;grid-template-columns:1.15fr 1fr;gap:14px;margin-top:14px}.n2 section{background:var(--panel);border-radius:9px;padding:16px 18px 18px}.n2 h3,.nrm h3{margin:0;font:italic 800 25px/1.15 Kanit,Tahoma,sans-serif}.n2 p{margin:2px 0 11px;color:var(--soft)}
 #nMk{display:grid;gap:8px}#nMk button{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 12px;text-align:start;border:0;border-radius:7px;min-height:62px;padding:6px 18px;background:linear-gradient(100deg,var(--a),var(--z))}#nMk b{font:italic 800 25px/1.1 Kanit,Tahoma,sans-serif}#nMk span{font-size:15px}#nMk button:hover{filter:brightness(1.14)}#nMk button:disabled{filter:grayscale(.8) brightness(.6)}
@@ -262,7 +263,7 @@ html:not(.ph) .nft{grid-area:st}html:not(.ph) .nst{max-height:calc(100vh - 254px
 </style>
 <div class="over" id="net" hidden><div class="nw">
 <div class="nh"><button class="sub" id="nX"></button><h2 id="nT"></h2><div id="nCd"><span>รหัสห้อง</span><button id="nCn" aria-label="รหัสห้อง แตะเพื่อชวนเพื่อน"></button><button class="go" id="nSi">ชวนเพื่อน</button></div><div id="nPl"></div></div>
-<div id="nHome"><p class="nno" id="nHx">หน้านี้ต่อกับเครื่องอื่นไม่ได้ ต้องเปิดเกมจากเว็บของเกมเอง</p><div class="nf0"><label>ชื่อของฉัน<input id="nNm" maxlength="14" autocomplete="off" spellcheck="false"></label><button class="sub" id="nNr">สุ่มชื่อ</button></div>
+<div id="nHome"><p class="nno" id="nHx">หน้านี้ต่อกับเครื่องอื่นไม่ได้ ต้องเปิดเกมจากเว็บของเกมเอง</p><div class="nf0"><label>ชื่อของฉัน<input id="nNm" maxlength="14" autocomplete="off" spellcheck="false"></label><button class="sub" id="nNr">สุ่มชื่อ</button><button class="sub" id="nCk">เช็กเน็ต</button></div>
 <div class="n2"><section><h3>เปิดห้อง</h3><p>เลือกโหมดแล้วส่งรหัสให้เพื่อน เปลี่ยนโหมดในห้องได้ตลอด</p><div id="nMk"><button data-mode="duel" style="--a:#1f5cff;--z:#b3261f"><b>ดวลทั่วไป</b><span>2-6 คน แบ่งทีมกันเอง</span></button><button data-mode="colo" style="--a:#b8742a;--z:#4a1c12"><b>โคลอสเซียม</b><span>2-3 คน ไต่ด่านด้วยกัน</span></button><button data-mode="raid" style="--a:#6a2ac0;--z:#1f0d3c"><b>เรดบอส</b><span>2-3 คน รุมบอส</span></button></div></section>
 <section><h3>เข้าห้องเพื่อน</h3><p>ใส่รหัส 6 ตัวที่เพื่อนส่งมา หรือกดลิงก์ของห้องได้เลย</p><div class="ncj"><input id="nCi" inputmode="numeric" placeholder="000 000" maxlength="7" autocomplete="off" aria-label="รหัสห้อง"><button class="go" id="nJn">เข้าห้อง</button></div></section></div></div>
 <div id="nMsg"><div id="nSp"></div><p id="nMt"></p><small id="nMh"></small><button class="go" id="nRe">ลองอีกครั้ง</button></div>
@@ -310,7 +311,7 @@ html:not(.ph) .nft{grid-area:st}html:not(.ph) .nst{max-height:calc(100vh - 254px
 <div class="over psh" id="phow" hidden><div class="psr"><h2>วิธีเล่นบนโทรศัพท์</h2><button class="go psx">เข้าใจแล้ว</button></div><div class="phg">
 <section><h3>ฝั่งซ้าย เดิน</h3><p>แตะแล้วลากตรงไหนก็ได้ของครึ่งซ้าย ยกนิ้วออกเมื่อไหร่ ตัวจะวิ่งไปหาบอลให้เอง</p></section>
 <section><h3>ฝั่งขวา ปุ่มละหนึ่งหน้าที่</h3><p>รับ/ตบ: อยู่บนพื้นคือรับ ลอยอยู่คือตบ โดด: กระโดดอย่างเดียว อยู่หน้าเน็ตคือบล็อก เซ็ต: ตั้งลูกให้เพื่อน ลอยอยู่คือหยอด ปุ่มที่ควรกดตอนนั้นจะมีขอบเหลือง</p></section>
-<section><h3>โดดตบ</h3><p>เพื่อนกำลังเซ็ต กดโดดค้างไว้ ตัวจะรอโดดให้พอดีจังหวะ แล้วไถนิ้วไปที่รับ/ตบได้เลย หรือแตะด้วยอีกนิ้วก็ได้ ถ้าแตะตรงจังหวะมือถึงบอลเป๊ะจะเป็นเพอร์เฟกต์</p></section>
+<section><h3>โดดตบ</h3><p>เพื่อนกำลังเซ็ต กดโดดค้างไว้ ตัวจะรอโดดให้พอดีจังหวะ แล้วไถนิ้วไปที่รับ/ตบได้เลย หรือแตะด้วยอีกนิ้วก็ได้ ถ้าแตะตรงจังหวะมือถึงบอลเป๊ะจะเป็นเพอร์เฟกต์ ลูกตบแรงของอีกฝั่งต้องรับหรือบล็อกก่อน ตบสวนทันทีได้เฉพาะลูกหยอดหรือลูกเบาที่ขึ้นว่า สวนได้!</p></section>
 <section><h3>เล็งลูกตบ</h3><p>ระหว่างลอยตัว ลากจอยไปข้างหน้าคือยาวท้ายคอร์ต ถอยหลังคือสั้นเฉียง ลงล่างคือปักหลังเน็ต</p></section>
 <section><h3>เสิร์ฟ</h3><p>กดปุ่มเสิร์ฟค้างไว้ แล้วปล่อยตอนขีดอยู่ช่วงเขียว ปุ่มโฟลตคือลูกส่าย ปุ่มโยนตบคือโยนเองแล้วโดดตบ</p></section>
 <section><h3>ไม้ตาย</h3><p>วงรอบปุ่มเต็มแล้วแตะได้เลย ตัวตบแตะแล้วค่อยตบ ตัวเซ็ตแตะแล้วค่อยเซ็ต ตอนเสิร์ฟจะเป็นเสิร์ฟไม้ตาย</p></section>
@@ -1360,6 +1361,9 @@ function serveStep(p,inp,dt){
 /* ---------- สัมผัสบอล ---------- */
 const canTouch=p=>{if(G.iai||G.pho||heldUp())return false;if(G.phase==='toss')return p===G.server;if(G.phase!=='rally'||G.dead||p.frz>0||p.fly>0)return false;
  if(!own(p.team,G.ball.x-p.dir*20))return false;return G.tt!==p.team||(G.tn<3&&(G.last!==p||(p.tr==='step'&&G.tn===1&&p.z>18&&p.sw==='hit')))};
+/* ลูกที่อีกฝั่งส่งมาแรงเกินกว่าจะตบสวนทันที: ต้องรับหรือบล็อกก่อน สวนได้เฉพาะลูกหยอด ลูกลอยข้าม และลูกตบที่จังหวะไม่ดีหรือเบาจริงๆ */
+const HARDP=112,HARD1=138; // แรงที่เริ่มสวนไม่ได้: ลูกตบทั่วไป (ราว 122 กม./ชม.) / ลูกที่ตบผิดจังหวะ
+const hardIn=t=>{const s=G.shot,h=G.lastHit;if(G.tt===t||G.phase!=='rally')return false;if(G.servefly)return true;if(!s)return!!(h&&h.k==='block'&&h.p.team!==t&&G.ball.vz<-300);if(s.team===t||s.tip)return false;return!!(s.ult||s.ur||s.srv||s.rd||s.P>=(s.g<=1?HARD1:HARDP))};
 function reach(p){
  const h=p.hum?p.tch?16:10:0,k=p.ch.h,w=(p.tr==='wide'?1.4:1)*(G.tm[p.team].dome>0?1.35:1)*(1+.22*pkT(p,'magnet'));
  if(p.dive>0||p.stun>.3)return{x:p.x+sgn(p.vx||p.dir)*42,z:24,r:(62+h)*w};
@@ -1375,11 +1379,12 @@ function contact(p,off){
  const b=G.ball,kind=p.sw,air=p.z>18,ax=p.aim.x*p.dir,ay=p.aim.y,srv=G.phase==='toss',n=!srv&&G.tt===p.team?G.tn:0,s=G.shot,dv=p.dive>0?Math.max(p.lun,180):0;if(p.stp>0){p.stp=0;p.vx*=.3}p.lun=p.dive>0?p.lun:0;
  const S=G.set&&G.set.team===p.team?G.set:null,bul=S&&S.nb;
  let g=p.hum?gradeH(p,off,1.12*(p.tch?1.25:1)*(S&&S.tick&&air?1.5:1)*(S&&S.float&&air?1.35:S&&S.brz&&air?1.15:1)*(bul?2:1)*(G.tm[p.team].stage>0?1.5:1)):gradeA(p,n===0&&s?s.P:0);if(p.asst){if(g>3)g=3;p.asst=0}if((bul||S&&(S.moon||S.gale||S.gag||S.mook))&&air&&kind==='hit')g=4;if(!p.hum&&S&&S.brz&&air&&kind==='hit'&&g<4&&Rn()<.6)g++;if(p.dev==='tp')Fx.buzz(g===4?34:air?22:14);
- p.sw=null;p.cd=.2;p.fol=.28;
+ p.sw=null;p.cd=.2;p.fol=.28;const hard=!srv&&n===0&&air&&hardIn(p.team);
  if(srv){begin(p);let P=100*f(p,'srv')*[0,.72,.88,1,1.15][g]*(p.boom?1.16:1);if(p.tr==='aura'){P*=1+.3*p.aura;p.aura=0}
   fire(p,'n',P,cl((ay<0?540:ax>0?850:700)+rnd(-54,54)+(g===1?rnd(-115,230):0),340,1080),{srv:1,g});if(g===4)perfect(b);bump();return}
  touch(p);
  if(s&&s.sure&&s.team!==p.team)receive(p,g,dv,s,kind==='set'); // ลูกที่มีแต่ UR กันได้ จะตบสวนหรือแตะข้ามเฉยๆ ไม่ได้
+ else if(hard){if(p.hum)Fx.pop('แรงไป ต้องรับก่อน!',p.x,p.z+286,'#ffd9a8',30);receive(p,Math.min(g,2),dv,s,false)} // ลอยอยู่แล้วเจอลูกตบแรง: ได้แค่ปัดขึ้น ตบสวนไม่ได้
  else if(air&&kind==='hit')spike(p,g,ax,ay,n);
  else if(kind==='set'&&(n===2||(air&&(ax>0||n===0)))){tip(p,ax,ay,n,air)}
  else if(kind==='hit'&&n===2){p.folK='bump';G.shot=null;lob(NX+p.dir*(640+rnd(-130,170)),R,520,wallH(1-p.team)?NH+wallH(1-p.team):undefined);G.lastHit={p,k:'kill'};Fx.sfx('bump')}
@@ -1746,6 +1751,7 @@ function stepPlayer(p,inp,dt){
  if(p.z>0||p.vz>0){const hang=p.boom&&p.hang>0&&Math.abs(p.vz)<170;if(hang)p.hang-=dt;p.vz-=PG*(hang?.18:p.tr==='buoy'&&p.vz<0&&p.z>70?.62:1)*dt;p.z+=p.vz*dt;if(p.z<=0){const v=p.vz;p.z=0;p.vz=0;p.al=0;p.bu=false;p.boom=0;p.jl=.05;p.fly=0;p.runD=0;p.dbl=0;Fx.dust(p.x,3);if(v<-500)Fx.sfx('land',.6)}}
  p.x+=p.vx*dt;p.run+=Math.abs(p.vx)*dt;clampX(p);
  if(p.tr==='aura'&&p.z<=0)p.aura=Math.min(1,p.aura+dt*.2);
+ if(p.sw&&p.z>12&&D(p)<90&&G.tt!==p.team&&!G.servefly&&G.ball.vx*p.dir<-50&&hardIn(p.team))p.sw=null; // กดตบอยู่หน้าเน็ตตอนลูกตบแรงมา = บล็อก
  p.blk=p.z>12&&!p.sw&&p.fol<=0&&D(p)<(p.hands>0?150:90)&&G.tt!==p.team;
  if(p.sw){p.swT-=dt;p.swAge+=dt;
   if(canTouch(p)){const r=reach(p),o=hyp(G.ball.x-r.x,G.ball.z-r.z)/(r.r+R*.6);
@@ -2023,7 +2029,7 @@ function think0(p){
   const out=Math.abs(seen(p.team).x-NX)>HALF+50+a.ex,me=G.asg[p.team]===p;
   if(me&&!(out&&G.tt!==p.team&&l>.3)){
    if(n===2||(n===1&&p.self))attack(p,o,false);
-   else if(n===0&&p.role!==2&&peak(b)>NH+120&&!G.servefly&&(b.x-NX)*p.dir>-280&&Math.abs(b.vx)<460&&tAt(b,330)>.25)attack(p,o,false); // ตบสวนลูกข้ามมาลอยๆ
+   else if(n===0&&p.role!==2&&peak(b)>NH+120&&!G.servefly&&(b.x-NX)*p.dir>-280&&Math.abs(b.vx)<460&&tAt(b,330)>.25&&!hardIn(p.team))attack(p,o,false); // ตบสวนลูกข้ามมาลอยๆ
    else if(n===1&&peak(b)>165&&tAt(b,140*p.ch.h)>0){
     const t=tAt(b,140*p.ch.h),x=b.x+b.vx*t;o.mx=go(p,x-p.dir*8+a.ex*.35);
     if(t<.04+a.pt*.35&&Math.abs(p.x-x)<66)o.set=true;else if(Math.abs(p.x-x)/SP0*.9>t+.14)low(p,o,a);
@@ -3403,6 +3409,7 @@ function dashLines(x,y,col){c.save();c.globalAlpha=eSoft()?EY.wh*.36:.55;c.fillS
 const BTN={k1:{hit:'F',set:'G',jump:'W',ult:'R'},k2:{hit:'K',set:'L',jump:'↑',ult:'O'},g:{hit:'X',set:'B',jump:'A',ult:'Y'}};
 let TOUCH=false;const BTT={hit:'ตบ',set:'เซ็ต',jump:'โดด',ult:'ไม้ตาย'},btn=(p,k)=>p.dev==='tp'||TOUCH&&p.dev==='k1'?BTT[k]:(BTN[p.dev]||BTN.g)[k];let humans=[];const pn=p=>p.nm||'P'+(humans.indexOf(p)+1);
 const dodgeCut=p=>!p.ch.ur&&!bigSet()&&iaiUp(1-p.team); // ฝั่งโน้นมีราตรีตั้งท่ารอ: ตบไปโดนสวนแน่
+const ctrOk=p=>{const b=G.ball;return!hardIn(p.team)&&peak(b)>NH+110&&tAt(b,320)>.22&&Math.abs(b.vx)<520}; // ลูกลอยข้ามมาเบาๆ ตบสวนได้เลย
 const slant=(x,y,w,h,s,g=c)=>{g.beginPath();g.moveTo(x+s,y);g.lineTo(x+w+s,y);g.lineTo(x+w,y+h);g.lineTo(x,y+h);g.closePath()};
 const BK='#0b0813',SHP=P2('M0,-19C7,-13 14,-12 18,-12C18,5 12,16 0,22C-12,16 -18,5 -18,-12C-14,-12 -7,-13 0,-19Z');
 const split=(t,x,y,s,al2='center',w=800,o=5,it='italic')=>{text(t,x-2.2,y,s,'#ff2a4a',al2,0,w,c,it);text(t,x+2.2,y,s,'#19d8ff',al2,0,w,c,it);text(t,x,y,s,'#fff',al2,o,w,c,it)};
@@ -3423,7 +3430,7 @@ function labels(dt){
   if(p.chg>=0&&p.z<=0&&G.phase!=='auto'){if(p.inz)text('ปล่อย!',hx,ty,32*UX,'#ff4a5c','center',7,800,c,'italic');continue}if(p.frz>0||p.kn)continue;
   if(mine&&p.dev==='tp'){const w=tpCall(p);if(w)text(w,cl(hx,90,W-90),(p.z>18?scr(p.x,p.z)[1]+44:ty)-Math.abs(Math.sin(G.time*(eSoft()?4:9)))*5,34,col,'center',7,800,c,'italic')}
   if(mine){const n=G.tt===p.team?G.tn:0;let w;
-   if(n===0)w='รับ! '+btn(p,'hit');else if(n===1)w='เซ็ต! '+btn(p,'set');else if(p.z>0)w=dodgeCut(p)?'หยอดหลบดาบ! '+btn(p,'set'):'ตบ! '+btn(p,'hit');
+   if(n===0)w=ctrOk(p)?'สวนได้! โดดตบเลย':'รับ! '+btn(p,'hit');else if(n===1)w='เซ็ต! '+btn(p,'set');else if(p.z>0)w=dodgeCut(p)?'หยอดหลบดาบ! '+btn(p,'set'):'ตบ! '+btn(p,'hit');
    else{const h=jumpH(p,BOOM),hn=jumpH(p,1.05),q=G.set&&(G.set.type==='quick'||G.set.type==='shoot'),pk=peak(b),bo=!q&&pk>p.rz+hn*1.2,z=bo?Math.min(p.rz+h*.95,pk-6):Math.min(p.rz+hn*.95,pk-6),t=tAt(b,z),le=t-riseT(bo?h:hn),need=.49/chgRate(p);
     w=t<0?'รับ! '+btn(p,'hit'):bo&&le>need+.1?'เตรียมโดด':bo&&le>.12?'ค้าง '+btn(p,'jump')+'!':'โดด! '+btn(p,'jump');
     if(t>0){const[x,y]=scr(b.x+b.vx*t,z);c.strokeStyle=BK;c.lineWidth=6;c.beginPath();c.arc(x,y,17,0,7);c.stroke();c.strokeStyle=col;c.lineWidth=3;c.beginPath();c.arc(x,y,17+cl(t,0,1.3)*72,0,7);c.stroke();c.beginPath();c.arc(x,y,17,0,7);c.stroke()}}
@@ -4505,7 +4512,7 @@ function aimMark(){ // ลอยตัวจะตบอยู่: แต้ม�
  const p=tpP();if(!p||p.z<=18||G.phase!=='rally'||G.tt!==p.team||G.last===p&&p.tr!=='step'||!incoming(p.team))return;const ax=TI.mx*p.dir,L0=TI.my<0?p.boom?225:310:ax>0?835:ax<0?430:610,x=NX+p.dir*L0;
  for(const[w,col]of[[13,'#0b0813b0'],[7,'#ffe14a']]){c.strokeStyle=col;c.lineWidth=w;c.beginPath();c.ellipse(x,GY+3,52,11,0,0,7);c.stroke();c.beginPath();c.moveTo(x-22,GY-62);c.lineTo(x,GY-34);c.lineTo(x+22,GY-62);c.stroke()}}
 /* ---------- คำบอกจังหวะ แถบเสิร์ฟ มินิเกม และหน้าผู้เล่นบนจอ ---------- */
-function tpCall(p){if(p.z>18&&G.tn===2&&G.tt===p.team&&dodgeCut(p))return'แตะเซ็ต! หยอดหลบดาบ';if(p.armed&&p.ch.pos!==2&&p.z<=0&&G.tn===2)return S.one?'ไม้ตายพร้อม กดค้าง!':'ไม้ตายพร้อม โดด!';const a=smart(p);if(!S.one)return a==='dig'?'รับ!':a==='set'?'เซ็ต!':a==='spike'?TI.pre?'':'ตบ!':a==='jump'||a==='hop'?p.chg>=0?'กำลังชาร์จ':TI.arm&&TI.arm.j?'รอจังหวะ':'โดด!':'';return a==='dig'?'รับ!':a==='set'?'เซ็ต!':a==='spike'?'ตบ!':a==='jump'?p.chg>=0?'กำลังชาร์จ':S.tas>1?TI.arm?'รอจังหวะ':'กดค้าง!':'โดด!':''}
+function tpCall(p){if(p.z>18&&G.tn===2&&G.tt===p.team&&dodgeCut(p))return'แตะเซ็ต! หยอดหลบดาบ';if(p.armed&&p.ch.pos!==2&&p.z<=0&&G.tn===2)return S.one?'ไม้ตายพร้อม กดค้าง!':'ไม้ตายพร้อม โดด!';if(p.z<=0&&G.tt!==p.team&&ctrOk(p))return S.one?'สวนได้! กดค้าง':'สวนได้! โดดตบ';const a=smart(p);if(!S.one)return a==='dig'?'รับ!':a==='set'?'เซ็ต!':a==='spike'?TI.pre?'':'ตบ!':a==='jump'||a==='hop'?p.chg>=0?'กำลังชาร์จ':TI.arm&&TI.arm.j?'รอจังหวะ':'โดด!':'';return a==='dig'?'รับ!':a==='set'?'เซ็ต!':a==='spike'?'ตบ!':a==='jump'?p.chg>=0?'กำลังชาร์จ':S.tas>1?TI.arm?'รอจังหวะ':'กดค้าง!':'โดด!':''}
 function tpServe(p,sx){
  const x=cl(sx,250,W-250),y=300;if(G.charge<0){if((S.tut||0)<6&&G.phT>.5)text('กดปุ่มเสิร์ฟค้างไว้ แล้วปล่อยตอนขีดอยู่ช่วงเขียว',cl(x,420,W-420),y+18,30,'#ffe14a','center',7,700);return}
  c.save();c.translate(x,y);c.scale(1.5,1.5);c.translate(-x,-y-60);c.fillStyle='#0b0813ec';slant(x-142,y+60,280,32,7);c.fill();const z=(a,b1,q)=>{c.fillStyle=q;slant(x-133+a*264,y+68,(b1-a)*264,16,3.4);c.fill()};z(0,.3,'#5a2f3a');z(.3,.93,'#c99a2c');z(.74,.88,'#3fe07a');z(.93,1,'#d8203c');c.fillStyle='#fff';slant(x-133+G.charge*264-3,y+56,6,40,8);c.fill();c.restore()}
@@ -4699,7 +4706,8 @@ function nLoad(s,cfg,me,devs,names){ // วางสถานะที่ได�
 /* ==================== เล่นข้ามเครื่อง: เดินล่วงหน้าแล้วย้อนแก้ (rollback) ====================
    ทุกเครื่องเดินเกมที่เวลาปัจจุบันพร้อมกัน ปุ่มของเพื่อนที่ยังมาไม่ถึงเดาไปก่อนว่ากดค้างเหมือนเดิม พอปุ่มจริงมาถึงแล้วไม่ตรงก็ย้อนไปเฟรมนั้น คำนวณใหม่ในพริบตา
    ปุ่มของตัวเองจึงติดทันทีเหมือนเล่นคนเดียว (หน่วงแค่ NW.D เฟรม ให้ปุ่มเดินทางไปถึงเพื่อนทัน) โฮสต์เป็นคนชี้ขาดว่าแต่ละเฟรมใครกดอะไร */
-const RW=30; // เดินนำเฟรมที่ยืนยันแล้วได้ไม่เกินเท่านี้
+const RW=96,QE=4,QN=32; // เดินนำเฟรมที่ยืนยันแล้วได้ไม่เกิน RW · จดสถานะทุก QE เฟรม เก็บไว้ QN ชุด (การจดแพงกว่าการเดินเกม 4 เท่า จดห่างๆ แล้วเดินซ้ำอีกนิดถูกกว่ามาก)
+const qAt=t=>{for(let k=Math.floor(t/QE),n=0;n<QN;k--,n++){const q=NW.Q[k&QN-1];if(q&&q.t<=t&&Math.floor(q.t/QE)===k)return q}return null}; // สถานะล่าสุดที่จดไว้ก่อนหรือตรงกับเฟรม t
 function qSave(){ // จดทุกค่าที่มีผลกับเกม พร้อมจำว่าเป็นของ object ตัวไหน
  const L=[],seen=new Set();
  const vis=x=>{seen.add(x);if(Array.isArray(x)){const a=x.slice();L.push(x,a,null);for(const y of a)if(y!==null&&typeof y==='object'&&!seen.has(y))vis(y);return}
@@ -4720,9 +4728,9 @@ function rPut(i,t,v){ // ได้ปุ่มของช่อง i เฟร�
  const w=NW.W[i];if(!w)return;v=v>>>0;if(t>w.k+1||t<=NW.tick-250)return;if(t===w.k+1)w.k=t;else if(w.a[t&255]===v)return;w.a[t&255]=v;if(t<NW.tick&&w.u[t&255]!==v&&t<NW.bad)NW.bad=t}
 function rEv(t,e){const L=NW.EV.get(t);L?L.push(e):NW.EV.set(t,[e]);if(t<NW.tick&&t<NW.bad)NW.bad=t}
 function rRun(to){ // เดินให้ถึงเฟรม to ถ้ามีเฟรมที่เดาผิดย้อนไปแก้ก่อน คืน false ถ้าย้อนไม่ถึง (ต้องขอสถานะใหม่)
- if(NW.bad<NW.tick){const b=NW.bad,q=NW.Q[b&31];if(!q||q.t!==b)return false;NW.rb++;NW.rbn+=NW.tick-b;const back=NW.tick,p0=NW.sm?nPos():null;fxBack(b);qLoad(q.S);NW.tick=b;NW.bad=Infinity;while(NW.tick<back)rOne();if(p0)nFixed(p0,nPos())}
+ if(NW.bad<NW.tick){const q=qAt(NW.bad);if(!q)return false;NW.rb++;NW.rbn+=NW.tick-q.t;const back=NW.tick,p0=NW.sm?nPos():null;fxBack(q.t);for(let i=0;i<QN;i++)if(NW.Q[i]&&NW.Q[i].t>q.t)NW.Q[i]=null;qLoad(q.S);NW.tick=q.t;NW.bad=Infinity;while(NW.tick<back)rOne();if(p0)nFixed(p0,nPos())}
  NW.bad=Infinity;while(NW.tick<to)rOne();return true}
-function rOne(){const t=NW.tick,W=NW.W,w=[];NW.Q[t&31]={t,S:qSave()};for(let i=0;i<W.length;i++){const q=W[i];if(q)w[i]=q.u[t&255]=wAt(q,t)}nTick({w,ev:NW.EV.get(t)})}
+function rOne(){const t=NW.tick,W=NW.W,w=[],k=Math.floor(t/QE),q0=NW.Q[k&QN-1];if(!q0||Math.floor(q0.t/QE)!==k)NW.Q[k&QN-1]={t,S:qSave()};for(let i=0;i<W.length;i++){const q=W[i];if(q)w[i]=q.u[t&255]=wAt(q,t)}nTick({w,ev:NW.EV.get(t)})}
 function rSure(){ // เฟรมล่าสุดที่รู้ปุ่มครบทุกคน
  let c=NW.tick-1;for(let i=0;i<NW.W.length;i++){const w=NW.W[i],p=G.ps[i];if(w&&p.hum)c=Math.min(c,NW.host||!w.my?w.k:w.ek)}if(NW.evS<NW.evN)c=Math.min(c,NW.CF);const N=NW;if(c>N.CF){N.CF=c;fxSure(c)}return N.CF}
 
@@ -4735,27 +4743,42 @@ function rdSlot(B,f){const i=B.u8();let t=B.u32();const n=B.u8();for(let j=0;j<n
    หาเพื่อนด้วยรหัสห้อง 6 หลักผ่านตัวกลางสาธารณะหลายเจ้าพร้อมกัน (เจ้าไหนล่มก็ยังเจอกัน) ข้อความเข้ารหัสด้วยรหัสห้อง
    จากนั้นต่อตรงระหว่างเครื่อง (WebRTC) ถ้าเครือข่ายไม่ยอมให้ต่อตรงจะส่งผ่านตัวกลางแทน (ช้ากว่า) */
 const NCF={mq:['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt','wss://test.mosquitto.org:8081/mqtt'],pj:'wss://0.peerjs.com/peerjs',
- ice:[{urls:['stun:stun.l.google.com:19302','stun:stun.cloudflare.com:3478']}],direct:8000,...(window.NETCFG||{})};
+ ice:[{urls:['stun:stun.l.google.com:19302','stun:stun.cloudflare.com:3478']}],direct:6000,
+ tn:[{urls:['turn:freeturn.net:3478','turn:freeturn.net:3478?transport=tcp'],username:'free',credential:'free'},{urls:['turn:staticauth.openrelay.metered.ca:80','turn:staticauth.openrelay.metered.ca:443','turns:staticauth.openrelay.metered.ca:443?transport=tcp'],k:'openrelayprojectsecret'}], // เซิร์ฟเวอร์ช่วยต่อสายที่เปิดให้ทุกคนใช้ฟรี (ค่าพวกนี้ผู้ให้บริการประกาศไว้สาธารณะ)
+ ...(window.NETCFG||{})};
 const netCan=()=>typeof RTCPeerConnection==='function'&&typeof WebSocket==='function'&&!!(window.crypto&&crypto.subtle);
 const ridN=(n,A='abcdefghijkmnpqrstuvwxyz23456789')=>{const b=crypto.getRandomValues(new Uint8Array(n));let s='';for(const x of b)s+=A[x%A.length];return s};
 const TE=new TextEncoder,TD=new TextDecoder,b64=u=>{let s='';for(let i=0;i<u.length;i+=8192)s+=String.fromCharCode.apply(null,u.subarray(i,i+8192));return btoa(s)},u64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 {let done=0;NCF.load=async()=>{if(done)return;done=1;try{const r=await fetch('net.json',{cache:'no-store'});if(r.ok){const j=await r.json();if(Array.isArray(j.ice)&&j.ice.length)NCF.ice=[...j.ice,...NCF.ice];if(Array.isArray(j.mq)&&j.mq.length)NCF.mq=[...j.mq,...NCF.mq]}}catch(e){}}} // ใครมี TURN ของตัวเองใส่ใน net.json ได้
 
+/* ---- เซิร์ฟเวอร์ช่วยต่อสาย (TURN) ----
+   ใช้เมื่อสองเครื่องต่อตรงกันไม่ได้ เช่นเน็ตมือถือ เร็วและนิ่งกว่าทางสำรองมาก ลองทุกเจ้าแล้วใช้เจ้าที่ตอบเร็วสุด ของตัวเองใน net.json มาก่อนเสมอ */
+const slp=ms=>new Promise(r=>setTimeout(r,ms)),isTn=s=>/^turns?:/.test([].concat(s&&s.urls||[])[0]||'');let icP=null,tnP=null,tnL=null,icT=0;
+async function tnAll(){const L=NCF.ice.filter(isTn);for(const s of NCF.tn||[]){if(!s.k){L.push(s);continue}try{const u=(Date.now()/1000|0)+86400+':spike',k=await crypto.subtle.importKey('raw',TE.encode(s.k),{name:'HMAC',hash:'SHA-1'},false,['sign']);L.push({urls:s.urls,username:u,credential:b64(new Uint8Array(await crypto.subtle.sign('HMAC',k,TE.encode(u))))})}catch(e){}}return L}
+const icSet=L=>{NCF.now=[...NCF.ice.filter(s=>!isTn(s)),...L]};
+function iceReady(){if(icP&&Date.now()-icT<4e7)return icP;icT=Date.now();tnP=tnL=null;return icP=(async()=>{await NCF.load();icSet(await tnAll())})()}
+const tnTry=(s,ms=4500)=>new Promise(r=>{const t=performance.now();let pc=null,d=0;const end=v=>{if(d)return;d=1;try{pc.close()}catch(e){}r(v)};try{pc=new RTCPeerConnection({iceServers:[s],iceTransportPolicy:'relay'});pc.createDataChannel('x');pc.onicecandidate=e=>{if(e.candidate&&/ typ relay/.test(e.candidate.candidate))end(Math.max(1,performance.now()-t))};pc.createOffer().then(o=>pc.setLocalDescription(o)).catch(()=>end(0));setTimeout(()=>end(0),ms)}catch(e){end(0)}});
+function tnProbe(){iceReady();return tnP||(tnP=(async()=>{await icP;const L=await tnAll(),R=await Promise.all(L.map(async s=>({s,own:NCF.ice.includes(s),ms:await tnTry(s)})));tnL=R.filter(q=>q.ms).sort((a,b)=>(b.own-a.own)||a.ms-b.ms);if(tnL.length)icSet(tnL.slice(0,2).map(q=>q.s));return tnL})())}
+
+const natTry=()=>new Promise(r=>{let pc=null,v6=0,d=0;const S=new Set(),end=()=>{if(d)return;d=1;try{pc.close()}catch(e){}r({n:S.size,v6})};try{pc=new RTCPeerConnection({iceServers:NCF.ice.filter(s=>!isTn(s))});pc.createDataChannel('x');pc.onicecandidate=e=>{if(!e.candidate)return end();const c=e.candidate.candidate.split(' ');if(c[7]==='srflx'){if(c[4].includes(':'))v6=1;else S.add(c[5])}};pc.createOffer().then(o=>pc.setLocalDescription(o)).catch(end);setTimeout(end,3500)}catch(e){end()}}); // เครือข่ายนี้เปิดช่องเดียวให้ทุกปลายทาง (ต่อตรงได้ง่าย) หรือเปลี่ยนช่องตามปลายทาง (ต่อตรงยาก)
 /* ---- ตัวกลางแบบ MQTT (เขียนเองเฉพาะที่ใช้) ---- */
 const mqS=s=>{const b=TE.encode(s);return[b.length>>8,b.length&255,...b]};
 function mqP(h,...parts){let n=0;for(const p of parts)n+=p.length;const l=[];let x=n;do{let d=x%128;x=x/128|0;if(x)d|=128;l.push(d)}while(x);const o=new Uint8Array(1+l.length+n);o[0]=h;o.set(l,1);let at=1+l.length;for(const p of parts){o.set(p,at);at+=p.length}return o}
+const mLag=(m,k,f)=>{const q=NCF.mlag;if(!q)return f();const t=performance.now(),i=NCF.mq.indexOf(m.url),d=(Array.isArray(q.d)?q.d[i]??q.d[0]:q.d)+Math.random()*q.j+(Math.random()<(q.l||0)?q.s||300:0)+lagOut(q),L=m['q'+k]||(m['q'+k]=[]),go=()=>{const n=performance.now();while(L.length&&L[0][0]<=n+.5)L.shift()[1]();if(L.length)setTimeout(go,L[0][0]-n)};L.push([Math.max(L.length?L[L.length-1][0]:0,t+d),f]);if(L.length===1)setTimeout(go,d)}; // ใช้ตอนทดสอบเน็ตช้าเท่านั้น: เข้าคิวแบบ TCP
 class Mq{
  constructor(url,on){Object.assign(this,{url,on,ok:false,subs:[],q:[],dead:false,try:0});this.go()}
  go(){if(this.dead)return;let w;try{w=new WebSocket(this.url,'mqtt')}catch(e){return}w.binaryType='arraybuffer';this.w=w;this.buf=new Uint8Array(0);
-  w.onopen=()=>w.send(mqP(16,mqS('MQTT'),[4,2,0,60],mqS('spk'+ridN(14))));w.onmessage=e=>this.rx(new Uint8Array(e.data));
+  w.onopen=()=>w.send(mqP(16,mqS('MQTT'),[4,2,0,60],mqS('spk'+ridN(14))));w.onmessage=e=>mLag(this,'r',()=>this.rx(new Uint8Array(e.data)));
   w.onclose=()=>{if(this.w!==w)return;this.ok=false;clearInterval(this.pg);if(!this.dead)this.tm=setTimeout(()=>this.go(),Math.min(12000,900*1.7**this.try++))}}
  rx(u){let b=this.buf;if(b.length){const n=new Uint8Array(b.length+u.length);n.set(b);n.set(u,b.length);b=n}else b=u;let at=0;
   for(;;){if(b.length-at<2)break;let l=0,m=1,i=at+1,ok=0;while(i<b.length){const d=b[i++];l+=(d&127)*m;m*=128;if(!(d&128)){ok=1;break}}if(!ok||b.length<i+l)break;const ty=b[at]>>4,p=b.subarray(i,i+l);at=i+l;
-   if(ty===2){if(p[1]){this.w.close();break}this.ok=true;this.try=0;if(this.subs.length)this.sub(...this.subs);this.pg=setInterval(()=>{try{this.w.send(new Uint8Array([192,0]))}catch(e){}},25000);const now=Date.now();for(const[t,d,x]of this.q)if(now-x<12000)this.pub(t,d);this.q=[];this.up&&this.up()}
+   if(ty===2){if(p[1]){this.w.close();break}this.ok=true;this.try=0;if(this.subs.length)this.sub(...this.subs);this.pt=0;this.ping();this.pg=setInterval(()=>this.ping(),25000);const now=Date.now();for(const[t,d,x]of this.q)if(now-x<12000)this.pub(t,d);this.q=[];this.up&&this.up()}
+   else if(ty===13&&this.pt){const r=performance.now()-this.pt;this.pt=0;this.rt=this.rt?this.rt+(r-this.rt)*.3:r;this.po&&this.po(r)}
    else if(ty===3){const n=p[0]<<8|p[1];this.on(TD.decode(p.subarray(2,2+n)),p.slice(2+n))}}
   this.buf=b.slice(at)}
+ ping(){if(!this.ok)return;const n=performance.now();if(this.pt){if(n-this.pt>9000)this.kick();return}this.pt=n;const w=this.w;mLag(this,'s',()=>{try{w.send(new Uint8Array([192,0]))}catch(e){}})} // วัดเวลาไปกลับของตัวกลางเจ้านี้ ถ้าเงียบไปนานคือสายตาย ต่อใหม่
  sub(...t){for(const x of t)if(!this.subs.includes(x))this.subs.push(x);if(this.ok){this.pid=(this.pid||0)%60000+1;const a=[this.pid>>8,this.pid&255];for(const x of t)a.push(...mqS(x),0);this.w.send(mqP(130,a))}}
- pub(t,d,drop){if(!this.ok){if(!drop){this.q.push([t,d,Date.now()]);if(this.q.length>40)this.q.shift()}return}if(drop&&this.w.bufferedAmount>9000)return;try{this.w.send(mqP(48,mqS(t),typeof d==='string'?TE.encode(d):d))}catch(e){}}
+ pub(t,d,drop){if(!this.ok){if(!drop){this.q.push([t,d,Date.now()]);if(this.q.length>40)this.q.shift()}return}if(drop&&this.w.bufferedAmount>9000)return;const w=this.w,z=mqP(48,mqS(t),typeof d==='string'?TE.encode(d):d);mLag(this,'s',()=>{try{w.send(z)}catch(e){}})}
  kick(){if(this.dead)return;clearTimeout(this.tm);clearInterval(this.pg);const w=this.w;this.w=null;this.ok=false;this.try=0;try{w&&w.close()}catch(e){}this.go()} // เพิ่งกลับมาจากแอปอื่น สายเดิมอาจตายเงียบๆ
  close(){this.dead=true;clearTimeout(this.tm);clearInterval(this.pg);try{this.w.close()}catch(e){}}}
 /* ---- ตัวกลางของ PeerJS (ใช้แค่ส่งข้อความหากัน) ---- */
@@ -4780,13 +4803,16 @@ class Sig{
  async rx(s){try{const u=u64(s),o=JSON.parse(TD.decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:u.subarray(0,12)},this.key,u.subarray(12))));if(this.dead||this.seen.has(o.m))return;this.seen.add(o.m);if(this.seen.size>600)this.seen=new Set([...this.seen].slice(300));this.on(o)}catch(e){}}
  async send(to,o){await this.ready;if(this.dead)return;o={...o,m:ridN(9),f:this.addr,s:this.sid};this.seen.add(o.m);const iv=crypto.getRandomValues(new Uint8Array(12)),c=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},this.key,TE.encode(JSON.stringify(o)))),u=new Uint8Array(12+c.length);u.set(iv);u.set(c,12);const s=b64(u);for(const q of this.M)q.pub(`${this.base}/${to}`,s);if(this.P[0]&&!(to==='hx'&&this.addr==='h0'))this.P[0].pub(this.base+(to==='hx'?'h0':to),s)}
  fastOn(){if(this.fo)return;this.fo=1;for(const q of this.M)q.sub(`${this.base}/F/${this.addr}`)}
- fast(to,u){let n=0;for(const q of this.M)if(q.ok&&n<2){q.pub(`${this.base}/F/${to}`,u,1);n++}} // ส่งสองทางพอ เผื่อทางหนึ่งช้า
+ fast(to,u,k=0,tr){const L=[];this.M.forEach((q,i)=>{if(q.ok){const r=q.rt||400;L.push([r+(tr&&tr[i]||r),q])}});L.sort((a,b)=>a[0]-b[0]);if(L.length)L[k%Math.min(2,L.length)][1].pub(`${this.base}/F/${to}`,u,1)} // สลับส่งผ่านสองเจ้าที่ใกล้ทั้งสองฝั่งที่สุด เจ้าหนึ่งสะดุดอีกเจ้ายังมา
+ pings(){for(const q of this.M)q.ping()}
+ get rts(){return this.M.map(q=>q.ok&&q.rt?Math.round(q.rt):0)}
  close(){this.dead=true;for(const q of[...this.M,...this.P])q.close()}}
 
+const lagOut=q=>{if(!q.o)return 0;const t=Date.now()%q.o[0];return t<q.o[1]?q.o[1]-t:0}; // อยู่ในช่วงเน็ตดับอีกกี่ ms (ใช้ตอนทดสอบ)
 /* ---- สายตรงระหว่างสองเครื่อง: ช่อง f เร็วแต่หายได้ ช่อง m ถึงแน่และเรียงลำดับ ---- */
 class Rtc{
  constructor(pid,sig){this.pid=pid;this.st='new';this.sig=sig;this.cq=[];this.rq=[];this.parts={};
-  const pc=this.pc=new RTCPeerConnection({iceServers:NCF.ice,...(NCF.pol?{iceTransportPolicy:NCF.pol}:{})});this.f=pc.createDataChannel('f',{negotiated:true,id:1,ordered:false,maxRetransmits:0});this.m=pc.createDataChannel('m',{negotiated:true,id:2});this.f.binaryType='arraybuffer';
+  const pc=this.pc=new RTCPeerConnection({iceServers:NCF.now||NCF.ice,...(NCF.pol?{iceTransportPolicy:NCF.pol}:{})});this.f=pc.createDataChannel('f',{negotiated:true,id:1,ordered:false,maxRetransmits:0});this.m=pc.createDataChannel('m',{negotiated:true,id:2});this.f.binaryType='arraybuffer';
   pc.onicecandidate=e=>{if(!e.candidate)return;this.cq.push(e.candidate.toJSON?e.candidate.toJSON():e.candidate);clearTimeout(this.ct);this.ct=setTimeout(()=>{if(this.cq.length)this.sig({k:'ice',c:this.cq.splice(0)})},this.cq.length>5?0:90)};
   const op=()=>{if(this.f.readyState==='open'&&this.m.readyState==='open'&&this.st!=='open'){this.st='open';this.onopen&&this.onopen()}};this.f.onopen=this.m.onopen=op;this.f.onmessage=e=>this.onfast&&this.onfast(new Uint8Array(e.data));this.m.onmessage=e=>this.rm(e.data);
   const bye=()=>{if(this.st==='dead')return;this.st='dead';this.onclose&&this.onclose()};this.m.onclose=bye;pc.onconnectionstatechange=()=>{if(/failed|closed/.test(pc.connectionState))bye()}}
@@ -4795,23 +4821,24 @@ class Rtc{
  async accept(sdp){if(this.pc.signalingState!=='have-local-offer')return;await this.pc.setRemoteDescription({type:'answer',sdp});this.fl()}
  ice(L){this.rq.push(...L);if(this.pc.remoteDescription)this.fl()}
  fl(){for(const c of this.rq.splice(0))this.pc.addIceCandidate(c).catch(()=>{})}
- fast(u){const q=NCF.lag;if(q){if(Math.random()<q.l)return;setTimeout(()=>this.f1(u),q.d+Math.random()*q.j);return}this.f1(u)} // NCF.lag ใช้ตอนทดสอบเน็ตช้าเท่านั้น
+ fast(u){const q=NCF.lag;if(q){if(Math.random()<q.l||lagOut(q))return;setTimeout(()=>this.f1(u),q.d+Math.random()*q.j);return}this.f1(u)} // NCF.lag ใช้ตอนทดสอบเน็ตช้าเท่านั้น
  f1(u){if(this.f.readyState==='open'&&this.f.bufferedAmount<16000)try{this.f.send(u)}catch(e){}}
- msg(o){const q=NCF.lag;if(q){setTimeout(()=>this.m1(o),q.d+q.j*.5);return}this.m1(o)}
+ msg(o){const q=NCF.lag;if(q){const t=performance.now();this.mt=Math.max((this.mt||0)+.1,t+q.d+q.j*.5+lagOut(q));setTimeout(()=>this.m1(o),this.mt-t);return}this.m1(o)}
  m1(o){if(this.m.readyState!=='open')return;const s=JSON.stringify(o);try{if(s.length<11000)this.m.send(s);else{const id=ridN(6),n=Math.ceil(s.length/11000);for(let i=0;i<n;i++)this.m.send(JSON.stringify({__:id,i,n,s:s.slice(i*11000,i*11000+11000)}))}}catch(e){}}
  rm(d){let o;try{o=JSON.parse(d)}catch(e){return}if(o.__){const P=this.parts[o.__]||(this.parts[o.__]=[]);P[o.i]=o.s;if(P.filter(x=>x!==undefined).length<o.n)return;delete this.parts[o.__];try{o=JSON.parse(P.join(''))}catch(e){return}}this.onmsg&&this.onmsg(o)}
+ async kind(){try{const S=await this.pc.getStats(),M=new Map();let p=null;S.forEach(r=>M.set(r.id,r));S.forEach(r=>{if(r.type==='transport'&&r.selectedCandidatePairId)p=M.get(r.selectedCandidatePairId)});if(!p)S.forEach(r=>{if(r.type==='candidate-pair'&&(r.selected||r.nominated&&r.state==='succeeded'))p=r});if(p){const a=M.get(p.localCandidateId),b=M.get(p.remoteCandidateId);this.tn=a&&a.candidateType==='relay'||b&&b.candidateType==='relay'?1:0}}catch(e){}} // ต่อตรงอยู่ หรือผ่านเซิร์ฟเวอร์ช่วย
  close(){this.st='dead';this.onclose=null;try{this.pc.close()}catch(e){}}}
 /* ---- ทางสำรอง: ส่งผ่านตัวกลาง ช้ากว่าแต่ต่อติดเสมอ ---- */
 class Rly{
- constructor(pid,sig){Object.assign(this,{pid,s:sig,st:'open',rly:1,id:0,got:0,out:new Map(),inn:new Map()});sig.fastOn();this.h=TE.encode(sig.addr.padEnd(9,' ').slice(0,9)+sig.sid);this.tm=setInterval(()=>{const t=Date.now();for(const[i,q]of this.out)if(t-q.t>900){q.t=t;sig.send(pid,{k:'rm',i,o:q.o})}},300)}
- fast(u){const b=new Uint8Array(14+u.length);b.set(this.h);b.set(u,14);this.s.fast(this.pid,b)}
+ constructor(pid,sig){Object.assign(this,{pid,s:sig,st:'open',rly:1,id:0,got:0,out:new Map(),inn:new Map()});sig.fastOn();this.h=TE.encode(sig.addr.padEnd(9,' ').slice(0,9)+sig.sid);this.rs=900;let n=0;this.tm=setInterval(()=>{const t=Date.now();for(const[i,q]of this.out)if(t-q.t>this.rs){q.t=t;sig.send(pid,{k:'rm',i,o:q.o})}if(n++%14===0){sig.pings();if(n>1)this.msg({t:'bq',r:sig.rts})}},300)}
+ fast(u,k){const b=new Uint8Array(14+u.length);b.set(this.h);b.set(u,14);this.s.fast(this.pid,b,k,this.tr)}
  fastIn(u){if(this.ps&&TD.decode(u.subarray(9,14))===this.ps&&this.onfast)this.onfast(u.subarray(14))}
  msg(o){const i=++this.id;this.out.set(i,{o,t:Date.now()});this.s.send(this.pid,{k:'rm',i,o})}
  sigIn(o){if(!this.ps)this.ps=o.s;if(o.s!==this.ps)return;if(o.k==='ra')this.out.delete(o.i);else if(o.k==='rm'){this.s.send(this.pid,{k:'ra',i:o.i});if(o.i>this.got)this.inn.set(o.i,o.o);while(this.inn.has(this.got+1)){const x=this.inn.get(++this.got);this.inn.delete(this.got);this.onmsg&&this.onmsg(x)}}}
  close(){this.st='dead';clearInterval(this.tm);this.onclose=null}}
 /* ==================== ห้องออนไลน์ ====================
    โฮสต์ถือสถานะห้องตัวจริง คนอื่นส่งคำขอมาแล้วโฮสต์กระจายผลให้ทุกคน */
-const NVER='27990054',RS0={mode:'duel',pts:11,sets:1,w2:1,lvl:.4,g:1,ur:2,dup:1,pick:0,arena:-1,spd:1.05,cut:1,sv:14,st:1,hc0:0,hc1:0,lock:0,clv:1,cst:0,rbs:0,rlv:0};
+const NVER='0bb3dcda',RS0={mode:'duel',pts:11,sets:1,w2:1,lvl:.4,g:1,ur:2,dup:1,pick:0,arena:-1,spd:1.05,cut:1,sv:14,st:1,hc0:0,hc1:0,lock:0,clv:1,cst:0,rbs:0,rlv:0};
 let RM=null; // {code,ep,host,me,st,set,slots[6],peers[],sig,link(แขก),...}
 const nPid=(()=>{let p='';try{p=sessionStorage.getItem('spkpid')||''}catch(e){}if(!/^[a-z0-9]{8}$/.test(p)){p=window.crypto&&crypto.getRandomValues?ridN(8):String(Math.random()).slice(2,10);try{sessionStorage.setItem('spkpid',p)}catch(e){}}return p})();
 const nPf=/iPhone|iPad|iPod/.test(UAP)||/Mac/.test(UAP)&&navigator.maxTouchPoints>2?'ios':/Android/.test(UAP)?'and':'pc';
@@ -4827,28 +4854,29 @@ function rNew(code,host){return{code,host,rid:host?ridN(8):'',ep:0,me:nPid,st:'l
 function roomHost(o={}){ // o = เปิดห้องเดิมต่อหลังรีเฟรชหน้า
  roomLeave(1);const code=o.code||String(1e5+Math.floor(crypto.getRandomValues(new Uint32Array(1))[0]/4294967296*9e5));RM=rNew(code,true);if(o.rid){RM.rid=o.rid;RM.ep=o.ep}
  RM.peers.push({id:RM.me,nm:S.nm,pf:nPf,loc:RM.loc,on:1,rdy:1,ord:0,rtt:0});rSit(RM.me,0,-1);if(!RCLV(RM.set.clv))RM.set.clv=1;S.rset={...RM.set};save();
- RM.sig=new Sig(code,'h'+RM.ep,hostSig);RM.hb=setInterval(roomBeat,1000);rSave();netUI()}
+ tnProbe();RM.sig=new Sig(code,'h'+RM.ep,hostSig);RM.hb=setInterval(roomBeat,1000);rSave();netUI()}
 const RCLV=n=>n>=0&&n<CLV.length;
 /* ---- เข้าห้อง ---- */
 function roomJoin(code,again){
  code=String(code||'').replace(/\D/g,'');if(code.length!==6)return;if(!again)roomLeave(1);
- if(!RM||!again){RM=rNew(code,false);RM.st='join'}RM.msg='กำลังหาห้อง '+code;RM.hint='';if(RM.sig)RM.sig.close();RM.sig=new Sig(code,RM.me,guestSig);clearInterval(RM.hb);RM.hb=setInterval(roomBeat,1000);rDial();netUI()}
+ if(!RM||!again){RM=rNew(code,false);RM.st='join'}RM.msg='กำลังหาห้อง '+code;RM.hint='';if(RM.sig)RM.sig.close();tnProbe();RM.sig=new Sig(code,RM.me,guestSig);clearInterval(RM.hb);RM.hb=setInterval(roomBeat,1000);rDial();netUI()}
 async function rDial(){ // แขกเรียกโฮสต์ (ใช้ทั้งเข้าครั้งแรกและกลับเข้าหลังหลุด)
  const R=RM;if(!R||R.host)return;if(R.link){R.link.close();R.link=null}clearInterval(R.dt);if(PH&&document.hidden&&R.in){R.dlt=1;return} // จอโทรศัพท์ปิดหรืออยู่แอปอื่น รอกลับมาก่อนค่อยต่อ
+ if(!NCF.now){await Promise.race([iceReady(),slp(900)]);if(RM!==R||R.host||R.link)return}
  R.dlt=0;R.to=R.in?'h'+R.ep:'hx';const j=R.jid=ridN(6),L=new Rtc('h',o=>R.sig.send(R.to,{...o,j}));R.dl=L;let sdp;try{sdp=await L.offer()}catch(e){R.err='เบราว์เซอร์นี้ต่อตรงไม่ได้';netUI();return}
  if(RM!==R||R.jid!==j)return;const go=()=>{R.sig.send(R.to,{k:'join',v:NVER,nm:S.nm,pf:nPf,loc:R.loc,sdp:(L.pc.localDescription||{}).sdp||sdp,j,re:R.in?1:0});if(R.in)R.sig.send('hx',{k:'hq',r:R.rid})};R.ans=0;go();const t0=Date.now();
  L.onopen=()=>{if(RM===R&&R.jid===j&&!R.link)rUp(L)};L.onclose=()=>{if(RM===R&&R.jid===j&&!R.link&&R.ans)rAlt(j)};
- R.dt=setInterval(()=>{if(RM!==R||R.jid!==j||R.link){clearInterval(R.dt);return}const t=Date.now()-t0;if(!R.ans){if(t>(R.in?1800:2400)*(1+(R.nj=(R.nj||0)))){R.nj++;go()}if(!R.in&&R.wasH&&t>4500){clearInterval(R.dt);roomHost(R.wasH);return}if(!R.in&&t>6500){const h=R.sig.up?'เช็กรหัสอีกที ถ้าโฮสต์สลับไปแอปอื่นอยู่ ให้กลับมาเปิดหน้าเกมค้างไว้ เครื่องนี้จะลองให้เรื่อยๆ':'ต่ออินเทอร์เน็ตไม่ได้ หรือเครือข่ายนี้ปิดกั้นไว้ ลองสลับระหว่าง Wi-Fi กับเน็ตมือถือ';if(R.hint!==h){R.hint=h;R.msg='ยังไม่เจอห้อง '+R.code;netUI()}}if(t>(R.in?NW&&NW.on?5500:8000:120000)){clearInterval(R.dt);R.nj=0;rLost()}}else{const q=Date.now()-R.ans;if(lna==='prompt'&&q>2500&&!R.hint){R.hint='ถ้าเบราว์เซอร์ถามขอเข้าถึงอุปกรณ์ในเครือข่าย กดอนุญาตได้เลย จะต่อกันได้เร็วขึ้น';netUI()}if(q>NCF.direct*(lna==='prompt'?1.6:1))rAlt(j)}},300);R.nj=0}
+ R.dt=setInterval(()=>{if(RM!==R||R.jid!==j||R.link){clearInterval(R.dt);return}const t=Date.now()-t0;if(!R.ans){if(t>(R.in?1800:2400)*(1+(R.nj=(R.nj||0)))){R.nj++;go()}if(!R.in&&R.wasH&&t>4500){clearInterval(R.dt);roomHost(R.wasH);return}if(!R.in&&t>6500){const h=R.sig.up?'เช็กรหัสอีกที ถ้าโฮสต์สลับไปแอปอื่นอยู่ ให้กลับมาเปิดหน้าเกมค้างไว้ เครื่องนี้จะลองให้เรื่อยๆ':'ต่ออินเทอร์เน็ตไม่ได้ หรือเครือข่ายนี้ปิดกั้นไว้ ลองสลับระหว่าง Wi-Fi กับเน็ตมือถือ';if(R.hint!==h){R.hint=h;R.msg='ยังไม่เจอห้อง '+R.code;netUI()}}if(t>(R.in?NW&&NW.on?R.upNo?3200:5500:8000:120000)){clearInterval(R.dt);R.nj=0;rLost()}}else{const q=Date.now()-R.ans;if(lna==='prompt'&&q>2500&&!R.hint){R.hint='ถ้าเบราว์เซอร์ถามขอเข้าถึงอุปกรณ์ในเครือข่าย กดอนุญาตได้เลย จะต่อกันได้เร็วขึ้น';netUI()}if(q>NCF.direct*(lna==='prompt'?1.6:1))rAlt(j)}},300);R.nj=0}
 let lna='';const lnaChk=async()=>{for(const n of['local-network','local-network-access'])try{const p=await navigator.permissions.query({name:n});lna=p.state;p.onchange=()=>{lna=p.state};return}catch(e){}}; // Chrome รุ่นใหม่ถามก่อนให้เว็บต่อกับเครื่องอื่นใน Wi-Fi เดียวกัน
 function rAlt(j){const R=RM;clearInterval(R.dt);if(R.link)return;R.jid=j+'r';if(R.dl)R.dl.close();const L=new Rly(R.to,R.sig);R.dl=L;R.sig.send(R.to,{k:'rly',v:NVER,nm:S.nm,pf:nPf,loc:R.loc,j:R.jid});L.onmsg=m=>{if(m.t==='hi'&&!R.link)rUp(L);guestMsg(m)};setTimeout(()=>{if(RM===R&&R.dl===L&&!R.link)rLost()},9000)}
-function rUp(L){const R=RM;clearInterval(R.dt);R.tkL=null;R.link=L;R.dl=null;R.last=Date.now();R.away=0;L.onmsg=guestMsg;L.onfast=b=>nPkt('h',b);L.onclose=()=>{if(RM===R&&R.link===L)rDrop()};if(L.rly){R.sig.onF=u=>L.fastIn(u);R.upT=Date.now();R.upN=0}netUI()}
+function rUp(L){const R=RM;clearInterval(R.dt);R.upNo=0;R.tkL=null;R.link=L;R.dl=null;R.last=Date.now();R.away=0;L.onmsg=guestMsg;L.onfast=b=>nPkt('h',b);if(L.kind)L.kind().then(()=>netUI());L.onclose=()=>{if(RM===R&&R.link===L)rDrop()};if(L.rly){R.sig.onF=u=>L.fastIn(u);R.upT=Date.now();R.upN=0}netUI()}
 function rDrop(){const R=RM;if(!R||R.host||R.dropT)return;R.link&&R.link.close();R.link=null;R.dropT=Date.now();R.msg='สายหลุด กำลังต่อใหม่';rDial();netUI()} // สายกับโฮสต์หลุด ต่อใหม่เอง
 function rLost(){const R=RM;if(!R)return;if(R.in&&rTake())return;R.st='lost';R.msg=R.in?'โฮสต์ออกจากห้องแล้ว':'ไม่เจอห้อง '+R.code+' ลองเช็กรหัสอีกที';if(NW&&G.net)nStop();netUI()}
 
 function guestSig(o){const R=RM;if(!R||R.host||!/^h\d+$/.test(o.f))return;const ep=+o.f.slice(1);
  if(o.k==='hb'){if(!R.link&&R.in&&o.r===R.rid&&ep!==R.ep&&!R.ans&&(ep>R.ep||Date.now()-(R.hbT||0)>3000)){R.hbT=Date.now();R.ep=ep;R.tkL=null;R.nj=0;rDial()}return} // มีคนรับช่วงเป็นโฮสต์อยู่แล้ว ไปหาคนนั้นเลย
  if(o.k==='no'&&o.j===R.jid){clearInterval(R.dt);R.st='lost';R.msg={ver:'เกมคนละรุ่นกับโฮสต์ ให้ทั้งสองเครื่องรีเฟรชหน้าเกม',full:'ห้องเต็มแล้ว',lock:'ห้องล็อกอยู่',ban:'โฮสต์เชิญออกจากห้องนี้'}[o.r]||'เข้าห้องไม่ได้';netUI();return}
- const U=R.upg;if(U&&o.j===U.j){if(o.k==='ans')U.L.accept(o.sdp).catch(()=>{});else if(o.k==='ice')U.L.ice(o.c);return}
+ const U=R.upg;if(U&&o.j===U.j){U.a=1;if(o.k==='ans')U.L.accept(o.sdp).catch(()=>{});else if(o.k==='ice')U.L.ice(o.c);return}
  if(o.k==='ans'&&o.j===R.jid&&R.dl&&!R.ans){R.ans=Date.now();R.to=o.f;R.ep=ep;R.hint='';R.msg='เจอห้องแล้ว กำลังต่อสาย';R.dl.accept(o.sdp).catch(()=>rAlt(R.jid));netUI()}
  else if(o.k==='ice'&&o.j===R.jid&&R.dl&&R.dl.ice)R.dl.ice(o.c);
  else if(o.k==='rm'||o.k==='ra'){const L=R.link&&R.link.rly?R.link:R.dl&&R.dl.rly?R.dl:null;if(L)L.sigIn(o)}}
@@ -4856,7 +4884,8 @@ const rLive=R=>1+[...R.links.values()].filter(E=>E.L&&E.L.st==='open').length,rG
  rBest=(o,e)=>{const a=[o.n|0,o.g|0,e,String(o.i||'')],b=[rLive(RM),rGm(),RM.ep,RM.me];for(let i=0;i<4;i++)if(a[i]!==b[i])return a[i]>b[i];return false}; // เทียบสองโฮสต์: เพื่อนต่ออยู่มากกว่า > กำลังแข่งอยู่ > รับช่วงทีหลัง > ชี้ขาดด้วยรหัสเครื่อง
 function hostSig(o){const R=RM;if(!R||!R.host)return;const id=o.f;
  if(o.k==='hq'){if(o.r===R.rid)rHb(id);return}
- if(o.k==='hb'){const e=+id.slice(1)||0;if(o.r!==R.rid){if(R.peers.length<2&&Date.now()-R.t0<9000)roomHost();return}if(o.i!==R.me&&rBest(o,e))rYield(e);return} // ห้องเดียวกันมีสองโฮสต์ เหลือไว้คนเดียวif(!/^[a-z0-9]{8}$/.test(id)||id===R.me)return;
+ if(o.k==='hb'){const e=+id.slice(1)||0;if(o.r!==R.rid){if(R.peers.length<2&&Date.now()-R.t0<9000)roomHost();return}if(o.i!==R.me&&rBest(o,e))rYield(e);return} // ห้องเดียวกันมีสองโฮสต์ เหลือไว้คนเดียว
+ if(!/^[a-z0-9]{8}$/.test(id)||id===R.me)return;
  if(o.k==='join'||o.k==='rly'){
   const no=r=>R.sig.send(id,{k:'no',r,j:o.j});if(o.v!==NVER)return no('ver');if(R.ban&&R.ban.has(id))return no('ban');const P=rPeer(id);
   if(!P){if(R.set.lock)return no('lock');if(R.peers.length>=8)return no('full')}
@@ -4867,16 +4896,16 @@ function hostSig(o){const R=RM;if(!R||!R.host)return;const id=o.f;
   const L=new Rtc(id,x=>R.sig.send(id,{...x,j:o.j}));bind(L);L.onopen=()=>rIn(id,E);L.answer(o.sdp).then(s=>{E.sdp=s;R.sig.send(id,{k:'ans',sdp:s,j:o.j})}).catch(()=>{});return}
  const E=R.links.get(id),U=R.ups.get(id);if(U&&U.j===o.j&&o.k==='ice'){U.L.ice(o.c);return}if(!E||!E.L)return;
  if(o.k==='up'){ // แขกที่ใช้ทางสำรองอยู่ ขอลองต่อตรงอีกรอบโดยไม่ตัดสายเดิม
-  if(!E.L.rly)return;if(U)U.L.close();const V={j:o.j,L:new Rtc(id,x=>R.sig.send(id,{...x,j:o.j}))},L=V.L;R.ups.set(id,V);L.onopen=()=>{if(RM!==R||R.links.get(id)!==E||R.ups.get(id)!==V){L.close();return}R.ups.delete(id);const old=E.L;E.L=L;E.j=o.j;L.onmsg=m=>hostMsg(id,m);L.onfast=b=>nPkt(id,b);L.onclose=old.onclose;for(const[,q]of old.out)L.msg(q.o);old.close();const P=rPeer(id);if(P){P.rtt=0;P.last=Date.now()}rPush()};
+  const P0=rPeer(id);if(!E.L.rly&&!(P0&&Date.now()-P0.last>800))return;if(U)U.L.close();const V={j:o.j,L:new Rtc(id,x=>R.sig.send(id,{...x,j:o.j}))},L=V.L;R.ups.set(id,V);L.onopen=()=>{if(RM!==R||R.links.get(id)!==E||R.ups.get(id)!==V){L.close();return}R.ups.delete(id);const old=E.L;E.L=L;E.j=o.j;L.onmsg=m=>hostMsg(id,m);L.onfast=b=>nPkt(id,b);L.onclose=old.onclose;for(const[,q]of old.out||[])L.msg(q.o);old.close();const P=rPeer(id);if(P){P.rtt=0;P.last=Date.now()}L.kind();rPush()};
   L.answer(o.sdp).then(s=>R.sig.send(id,{k:'ans',sdp:s,j:o.j})).catch(()=>{});return}
  if(o.k==='ice'){if(o.j===E.j&&E.L.ice)E.L.ice(o.c)}else if(E.L.sigIn)E.L.sigIn(o)}
-async function rUpg(){ // แขก: อยู่ทางสำรอง ลองต่อตรงเงียบๆ ติดเมื่อไหร่ค่อยย้ายไป
- const R=RM,old=R.link,j=ridN(6),L=new Rtc('h',o=>R.sig.send(R.to,{...o,j})),V=R.upg={j,L};R.upN++;L.onopen=()=>{if(RM!==R||R.upg!==V||R.link!==old){L.close();return}R.upg=null;R.link=null;rUp(L);R.rtt=0;for(const[,q]of old.out)L.msg(q.o);old.close()};
- try{const sdp=await L.offer();if(RM===R&&R.upg===V)R.sig.send(R.to,{k:'up',sdp,j})}catch(e){}setTimeout(()=>{if(R.upg===V){R.upg=null;L.close()}},10000)}
+async function rUpg(){ // แขก: อยู่ทางสำรอง หรือสายตรงเงียบไป ลองต่อสายใหม่เงียบๆ ติดเมื่อไหร่ค่อยย้ายไป
+ const R=RM,old=R.link,j=ridN(6),L=new Rtc('h',o=>R.sig.send(R.to,{...o,j})),V=R.upg={j,L};R.upN++;L.onopen=()=>{if(RM!==R||R.upg!==V||R.link!==old){L.close();return}R.upg=null;R.link=null;rUp(L);R.rtt=0;for(const[,q]of old.out||[])L.msg(q.o);if(!old.rly&&NW&&NW.on)nResync();old.close()};
+ try{const sdp=await L.offer();if(RM===R&&R.upg===V)R.sig.send(R.to,{k:'up',sdp,j})}catch(e){}if(!old.rly)setTimeout(()=>{if(RM===R&&R.upg===V&&!V.a&&R.link===old&&Date.now()-R.last>1500)R.upNo=1},1700);setTimeout(()=>{if(R.upg===V){R.upg=null;L.close()}},10000)}
 const cleanLoc=L=>(Array.isArray(L)?L:[]).slice(0,4).map(l=>({dev:String(l&&l.dev||'k1').slice(0,3),tch:l&&l.tch?1:0,tas:cl(l&&l.tas|0,0,2),one:l&&l.one?1:0,help:l&&l.help?1:0})),rNames=()=>new Set(RM.peers.map(p=>p.nm));
 function rIn(id,E){ // สายติดแล้ว: เข้าห้องหรือกลับเข้าห้อง
  const R=RM;let P=rPeer(id);const back=!!P;if(!P){let nm=cleanNm(E.i.nm)||'เพื่อน',k=2;while(rNames().has(nm))nm=cleanNm(E.i.nm).slice(0,11)+' '+k++;P={id,nm,pf:/^(pc|ios|and)$/.test(E.i.pf)?E.i.pf:'pc',loc:cleanLoc(E.i.loc),rdy:0,ord:Math.max(...R.peers.map(p=>p.ord))+1,rtt:0};if(!P.loc.length)P.loc=[{dev:'k1'}];R.peers.push(P);rSit(id,0,-1);rSay(P.nm+' เข้าห้อง')}
- else{P.loc=cleanLoc(E.i.loc);if(!P.loc.length)P.loc=[{dev:'k1'}];rSay(P.nm+' กลับมาแล้ว')}
+ else{P.loc=cleanLoc(E.i.loc);if(!P.loc.length)P.loc=[{dev:'k1'}];if(!(Date.now()-(R.hv||0)<9000))rSay(P.nm+' กลับมาแล้ว')}
  P.on=1;P.off=0;P.last=Date.now();P.ack=-1;E.L.msg({t:'hi',id,r:rPub()});if(NW&&G.net&&G.live)hostSnap(id);rPush();sfx('arm',.7)}
 function rGone(id){const R=RM,P=rPeer(id);const E=R.links.get(id);if(E){E.L.close();R.links.delete(id)}if(!P||!P.on)return;P.on=0;P.off=Date.now();P.rdy=0;rSay(P.nm+' สายหลุด');if(NW&&G.net&&G.live)hostAI(id);rPush()}
 function rKickOut(id,say){const R=RM,P=rPeer(id);if(!P)return;const E=R.links.get(id);if(E){E.L.msg({t:'bye',r:say});const L=E.L;R.links.delete(id);setTimeout(()=>L.close(),500)}if(NW&&G.net&&G.live)hostAI(id);R.peers=R.peers.filter(p=>p!==P);for(const s of R.slots)if(s.pid===id)s.pid='';rPush()}
@@ -4910,6 +4939,7 @@ function roomDo(id,a){ // คำขอจากคนในห้อง (โฮ�
 function rHostDo(a){const R=RM,lob=R.st==='lobby',I=a.i|0;
  if(a.a==='set'&&lob&&(a.k==='arena'?a.v>=-1&&a.v<ARENA.length:RPV[a.k]&&RPV[a.k].includes(a.v))){R.set[a.k]=a.v;if(a.k==='mode'){for(const s of R.slots.slice(rN()))s.pid='';for(const p of R.peers)if(p.on)p.loc.forEach((_,li)=>rSit(p.id,li,-1))}rFix();S.rset={...R.set};save()}
  else if(a.a==='kick'){(R.ban=R.ban||new Set()).add(a.id);rKickOut(a.id,'kick');return}
+ else if(a.a==='give'){rGive(a.id);return}
  else if(a.a==='lk'&&lob&&!R.slots[I].pid)R.slots[I].lk^=1;
  else if(a.a==='lv'&&lob&&!R.slots[I].pid){const L=[null,.1,.4,.7,.95];R.slots[I].lv=L[(L.indexOf(R.slots[I].lv)+1)%L.length]}
  else if(a.a==='mv'&&lob){const A=R.slots[I],B=R.slots[a.to|0];if(A&&B&&!B.lk&&!A.lk&&I%3===(a.to|0)%3){const x={...A};Object.assign(A,B);Object.assign(B,x)}}
@@ -4920,45 +4950,53 @@ function rHostDo(a){const R=RM,lob=R.st==='lobby',I=a.i|0;
  else if(a.a==='shuf'){R.slots.forEach((s,i)=>{const L=ofPos(i%3).filter(c=>c.id!==s.ch&&rUr(i,c.id)&&rDup(i,c.id));if(L.length)s.ch=vp(L).id});for(let b=0;b<rN();b+=3){const p=vp([[1,2,0],[2,0,1]]),q=R.slots.slice(b,b+3).map(s=>({pid:s.pid,li:s.li}));q.forEach((h,i)=>{Object.assign(R.slots[b+p[i]],h)})}roomStart();return}
  else return;rPush()}
 /* ---- กระจายสถานะห้อง ---- */
-function rPub(){const R=RM;return{ep:R.ep,rid:R.rid,st:R.st,set:R.set,mid:R.mid,host:R.me,slots:R.slots,peers:R.peers.map(p=>({id:p.id,nm:p.nm,pf:p.pf,on:p.on,rdy:p.rdy,ord:p.ord,rtt:p.rtt|0,loc:p.loc,ag:p.ag?1:0,rly:R.links.get(p.id)?.L?.rly?1:0})),ul:R.set.mode==='raid'?rUl():0}}
+function rPub(){const R=RM;return{ep:R.ep,rid:R.rid,st:R.st,set:R.set,mid:R.mid,host:R.me,slots:R.slots,peers:R.peers.map(p=>({id:p.id,nm:p.nm,pf:p.pf,on:p.on,rdy:p.rdy,ord:p.ord,rtt:p.rtt|0,loc:p.loc,ag:p.ag?1:0,rly:R.links.get(p.id)?.L?.rly?1:0,tn:R.links.get(p.id)?.L?.tn?1:0})),ul:R.set.mode==='raid'?rUl():0}}
 const rUl=()=>cl(S.raid|0,0,2); // ระดับเรดที่โฮสต์ปลดแล้ว
 const rAll=m=>{for(const[,E]of RM.links)E.L.msg(m)};
 function rPush(){const R=RM;if(!R||!R.host)return;clearTimeout(R.pt);R.pt=setTimeout(()=>{if(RM===R)rAll({t:'rm',r:rPub()})},40);netUI()}
 const nDo=a=>{if(!RM)return;if(RM.host)roomDo(RM.me,a);else if(RM.link)RM.link.msg({t:'do',a})};
 const rSay=t=>{const R=RM;if(!R)return;R.log.push(t);if(R.log.length>30)R.log.shift();if(R.host)rAll({t:'say',m:t});nToast(t)};
-function hostMsg(id,m){const P=rPeer(id);if(!P||!m)return;P.last=Date.now();if(m.t==='do')roomDo(id,m.a);else if(m.t==='bye')rKickOut(id,'');else if(m.t==='rd')P.ld=1;else if(m.t==='rs')hostSnap(id);else if(m.t==='ask')hostAsk(id,m.e);else if(m.t==='awy'){P.awy=m.v?1:0;rPush()}}
+function hostMsg(id,m){const P=rPeer(id);if(!P||!m)return;P.last=Date.now();if(m.t==='do')roomDo(id,m.a);else if(m.t==='bye')rKickOut(id,'');else if(m.t==='rd')P.ld=1;else if(m.t==='rs')hostSnap(id);else if(m.t==='ask')hostAsk(id,m.e);else if(m.t==='awy'){P.awy=m.v?1:0;rPush()}else if(m.t==='bq')bqIn((R=>R&&R.L)(RM.links.get(id)),m.r)}
+const bqIn=(L,r)=>{if(L&&L.rly&&Array.isArray(r))L.tr=r.slice(0,8).map(x=>+x||0)};
 function guestMsg(m){const R=RM;if(!R||R.host||!m)return;R.last=Date.now();
  if(m.t==='hi'){R.in=1;R.dropT=0;R.msg='';R.nj=0;rSave();rApply(m.r);if(R.st==='play'&&!(NW&&G.net&&G.live))nWait('กำลังเข้าเกมที่เล่นอยู่');sfx('uigo');netUI()}
- else if(m.t==='rm')rApply(m.r);else if(m.t==='go'){for(const s of(m.cfg&&m.cfg.slots)||[])s.nm=cleanNs(s.nm);roomGo(m.cfg)}else if(m.t==='mv'){const L=R.link;R.link=null;L&&L.close();R.ep=m.ep|0;R.dropT=Date.now();R.msg='กำลังย้ายห้อง';rDial();netUI()}else if(m.t==='snap')guestSnap(m);else if(m.t==='ev')guestEv(m);else if(m.t==='em')nEmote(m.p,cl(m.e|0,0,EMO.length-1));
- else if(m.t==='say'){R.log.push(String(m.m).slice(0,80));nToast(String(m.m).slice(0,80))}else if(m.t==='hand')rTake(1);else if(m.t==='fk'){try{nPkt('h',u64(m.b))}catch(e){}}else if(m.t==='pv'){R.pv={v:m.v||{},end:performance.now()+(m.s|0)};nVotes()}else if(m.t==='awy'){R.away=m.v?Date.now():0;netUI()}
+ else if(m.t==='bq')bqIn(R.link||R.dl,m.r);else if(m.t==='rm')rApply(m.r);else if(m.t==='go'){for(const s of(m.cfg&&m.cfg.slots)||[])s.nm=cleanNs(s.nm);roomGo(m.cfg)}else if(m.t==='mv'){const L=R.link;R.link=null;L&&L.close();R.ep=m.ep|0;R.dropT=Date.now();R.msg='กำลังย้ายห้อง';rDial();netUI()}else if(m.t==='snap')guestSnap(m);else if(m.t==='ev')guestEv(m);else if(m.t==='em')nEmote(m.p,cl(m.e|0,0,EMO.length-1));
+ else if(m.t==='say'){R.log.push(String(m.m).slice(0,80));nToast(String(m.m).slice(0,80))}else if(m.t==='hand'){if(m.to)R.hv=Date.now();rTake(1,m.to)}else if(m.t==='fk'){try{nPkt('h',u64(m.b))}catch(e){}}else if(m.t==='pv'){R.pv={v:m.v||{},end:performance.now()+(m.s|0)};nVotes()}else if(m.t==='awy'){R.away=m.v?Date.now():0;netUI()}
  else if(m.t==='bye'){R.st='lost';R.msg=m.r==='kick'?'โฮสต์เชิญออกจากห้องนี้':'โฮสต์ปิดห้องแล้ว';R.in=0;const L=R.link;R.link=null;L&&L.close();if(NW&&G.net)nStop();netUI()}}
 function rApply(r){const R=RM;if(!r||!Array.isArray(r.slots)||!Array.isArray(r.peers))return;const was=R.st;Object.assign(R,{ep:r.ep|0,rid:String(r.rid||''),st:r.st,set:r.set,mid:r.mid,hostId:r.host,slots:r.slots.map((s,i)=>({...s,ch:byId[s.ch]?s.ch:ofPos(i%3)[0].id})),peers:r.peers,ul:r.ul});if(was!=='lobby'&&R.st==='lobby'&&NW&&G.net)nStop();netUI()}
 /* ---- ชีพจรห้อง ---- */
-function roomBeat(){const R=RM;if(!R)return;const t=Date.now(),live=NW&&G.net&&G.live&&NW.run;nAwake();
- if(R.host){for(const P of R.peers){if(P.id===R.me)continue;const E=R.links.get(P.id);if(P.on&&E&&!live)E.L.fast(pBeat(P));if(P.on&&t-P.last>(live?3500:9000))rGone(P.id);if(!P.on&&t-P.off>(live||R.st!=='lobby'?180000:25000)){R.peers=R.peers.filter(q=>q!==P);for(const s of R.slots)if(s.pid===P.id)s.pid='';rPush()}}if((R.bt=(R.bt||0)+1)%3===0)rPush();if(R.bt%4===1)rHb('hx')}
- else if(R.link){if(R.link.rly&&!R.upg&&R.upN<6&&t-R.upT>[4000,12000,25000][Math.min(R.upN,2)]&&!document.hidden){R.upT=t;rUpg()}if(R.st==='over'&&NW&&NW.on){if((R.ov=(R.ov||0)+1)>3){R.ov=0;nOver()}}else R.ov=0;if(!live)R.link.fast(pBeat(R));if(t-R.last>(R.away?live?14000:75000:live?4000:9000))rDrop()}}
+function roomBeat(){const R=RM;if(!R)return;const t=Date.now(),live=NW&&G.net&&G.live&&NW.run;nAwake();if((R.kt=(R.kt||0)+1)%4===1){if(R.host)for(const[,E]of R.links)E.L&&E.L.kind&&E.L.kind();else R.link&&R.link.kind&&R.link.kind()}
+ if(R.host){for(const P of R.peers){if(P.id===R.me)continue;const E=R.links.get(P.id);if(P.on&&E&&!live)E.L.fast(pBeat(P),R.kt&1);if(P.on&&t-P.last>(live?3500:9000))rGone(P.id);if(!P.on&&t-P.off>(live||R.st!=='lobby'?180000:25000)){R.peers=R.peers.filter(q=>q!==P);for(const s of R.slots)if(s.pid===P.id)s.pid='';rPush()}}if((R.bt=(R.bt||0)+1)%3===0)rPush();if(R.bt%4===1)rHb('hx')}
+ else if(R.link){if(R.link.rly&&!R.upg&&R.upN<6&&t-R.upT>[4000,12000,25000][Math.min(R.upN,2)]&&!document.hidden){R.upT=t;rUpg()}else if(!R.link.rly&&live&&!R.away&&!R.upg&&t-R.last>1200&&t-(R.upT||0)>2500&&!document.hidden){R.upT=t;rUpg()}if(R.st==='over'&&NW&&NW.on){if((R.ov=(R.ov||0)+1)>3){R.ov=0;nOver()}}else R.ov=0;if(!live)R.link.fast(pBeat(R),R.kt&1);if(t-R.last>(R.away?live?14000:75000:live?R.upNo?3000:4000:9000))rDrop()}}
 let wkL=null;async function nAwake(){if(wkL||document.hidden||!navigator.wakeLock)return;wkL=1;try{wkL=await navigator.wakeLock.request('screen');wkL.addEventListener('release',()=>{wkL=null});if(!RM)wkL.release()}catch(e){wkL=null}} // อยู่ในห้องแล้วจออย่าเพิ่งดับ
 function rSave(){try{sessionStorage.setItem('spkroom',[RM.code,RM.host?1:0,RM.ep+1,RM.rid].join('|'))}catch(e){}} // รีเฟรชหน้าแล้วกลับห้องเดิม: เข้าเป็นแขกของคนที่รับช่วงไป ถ้าไม่มีใครอยู่และเคยเป็นโฮสต์ก็เปิดห้องเดิมใหม่
 function roomLeave(q){const R=RM;if(!R)return;clearInterval(R.hb);clearInterval(R.dt);clearTimeout(R.pt);if(R.host)rAll({t:'hand'});else if(R.link)R.link.msg({t:'bye'});const L=[...R.links.values()].map(e=>e.L),l=R.link,s=R.sig,d=R.dl;setTimeout(()=>{for(const x of L)x.close();l&&l.close();d&&d.close();s&&s.close()},350);RM=null;if(wkL&&wkL.release)wkL.release().catch(()=>{});try{sessionStorage.setItem('spkroom','')}catch(e){}if(NW&&G.net)nStop();if(!q)netUI()}
 
 /* ---- โฮสต์หาย: คนถัดไปตามลำดับที่เข้าห้องรับช่วงต่อ เกมเดินต่อจากสถานะในเครื่องของคนนั้น ---- */
-function rTake(now){ // เรียกเมื่อแขกต่อโฮสต์ไม่ได้แล้ว หรือโฮสต์บอกว่าจะไป (now)
- const R=RM;if(!R||R.host||!R.in)return false;if(!R.tkL||now){R.tkL=R.peers.filter(p=>p.id!==R.hostId&&(p.on||p.id===R.me)).sort((a,b)=>a.ord-b.ord).map(p=>p.id);R.tkE=R.ep;R.tkI=-1;R.old=R.hostId}
+function rTake(now,to){ // เรียกเมื่อแขกต่อโฮสต์ไม่ได้แล้ว หรือโฮสต์บอกว่าจะไป (now)
+ const R=RM;if(!R||R.host||!R.in)return false;if(!R.tkL||now){R.tkL=R.peers.filter(p=>p.id!==R.hostId&&(p.on||p.id===R.me)).sort((a,b)=>a.ord-b.ord).map(p=>p.id);R.tkE=R.ep;R.tkI=-1;R.old=R.hostId;if(to)R.tkL=[to,...R.tkL.filter(x=>x!==to)]}
  const i=++R.tkI,id=R.tkL[i];if(id===undefined){R.in=0;return false}clearInterval(R.dt);if(R.link){R.link.close();R.link=null}if(R.dl){R.dl.close();R.dl=null}R.ep=R.tkE+1+i;R.hostId=id;R.dropT=Date.now();
  if(id===R.me)rBecome();else{R.msg='กำลังย้ายห้องไปที่ '+((rPeer(id)||{}).nm||'เพื่อน');if(NW&&NW.on)nWait('โฮสต์หลุด กำลังย้ายห้อง');setTimeout(()=>{if(RM===R&&!R.host&&R.ep===R.tkE+1+i)rDial()},500);netUI()}return true}
 function rBecome(){ // เครื่องนี้เป็นโฮสต์คนใหม่
- const R=RM,t=Date.now();R.host=true;R.in=0;R.hostId=R.me;R.tkL=null;R.dropT=0;R.msg='';R.links=new Map();R.away=0;R.sig.close();R.sig=new Sig(R.code,'h'+R.ep,hostSig);if(R.st==='join')R.st='lobby';
+ const R=RM,t=Date.now();R.upNo=0;R.host=true;R.in=0;R.hostId=R.me;R.tkL=null;R.dropT=0;R.msg='';R.links=new Map();R.away=0;R.sig.close();R.sig=new Sig(R.code,'h'+R.ep,hostSig);if(R.st==='join')R.st='lobby';
  for(const P of R.peers){P.ack=-1;P.last=t+2500;if(P.id===R.old){P.on=0;P.off=t}if(P.id===R.me){P.on=1;P.rdy=1;P.loc=R.loc}}
  rSay((rPeer(R.me)||{}).nm+' เป็นโฮสต์คนใหม่');rSave();
  if(NW&&NW.on){NW.host=true;NW.fp=NW.tick;NW.run=1;for(let i=0;i<NW.W.length;i++){const w=NW.W[i];if(w){w.fl=w.k;w.lt=-1;if(w.pid===undefined)w.pid=(NW.cfg.slots[i]||{}).pid}}hostAI(R.old);nWait('')}
  else if(R.st==='play'){R.st='lobby'}rPush();netUI()}
+function rGive(id){ // โฮสต์ยกห้องให้คนอื่นดูแลต่อ เช่นเครื่องนั้นเน็ตนิ่งกว่า (ทำได้ตอนอยู่ในห้อง)
+ const R=RM,P=rPeer(id),E=R&&R.links.get(id);if(!R||!R.host||R.st!=='lobby'||!P||!P.on||!E||id===R.me)return;rSay('ให้ '+P.nm+' เป็นโฮสต์');E.L.onclose=null;E.L.msg({t:'hand',to:id});const ep=R.ep+1;setTimeout(()=>{if(RM===R&&R.host)rYield(ep)},250)}
 function rYield(ep){ // มีโฮสต์อีกคนของห้องนี้อยู่แล้ว (เช่นเราเน็ตหลุดไปแล้วเพื่อนรับช่วง) เครื่องนี้กลับเข้าเป็นแขก
  const R=RM,L=[...R.links.values()].map(E=>E.L),s=R.sig;rAll({t:'mv',ep});setTimeout(()=>{for(const l of L)l&&l.close();s.close()},700);R.links=new Map();R.host=false;R.in=1;R.ep=ep;R.hostId='';R.tkL=null;R.nj=0;R.sig=new Sig(R.code,R.me,guestSig);R.dropT=Date.now();R.msg='กำลังกลับเข้าห้อง';
  if(NW&&NW.on){NW.host=false;NW.run=0;nWait('กำลังกลับเข้าห้อง')}rDial();netUI()}
 function rWake(ms){ // กลับมาจากแอปอื่นหรือปลดล็อกจอ
  const R=RM;if(!R||ms<2500)return;R.sig.wake();if(R.host){R.sig.send('hx',{k:'hq',r:R.rid})}else if(R.dlt||!R.link)rDial();netUI()}
+
+/* เน็ตของเครื่องนี้เปลี่ยน (สลับ Wi-Fi กับเน็ตมือถือ): ต่อตัวกลางใหม่ทันที แล้วแขกลองต่อสายใหม่เลย ไม่ต้องรอให้สายเดิมหมดเวลา */
+let ntT=0;const netChg=()=>{const R=RM,t=Date.now();if(!R||!R.sig||t-ntT<3000)return;ntT=t;R.sig.wake();setTimeout(()=>{if(RM===R&&!R.host&&R.link&&!R.upg&&Date.now()-R.last>500){R.upT=Date.now();rUpg()}},900)};
+addEventListener('online',netChg);{const n=navigator.connection;let ty=n&&n.type;if(n&&n.addEventListener)n.addEventListener('change',()=>{if(n.type!==ty){ty=n.type;netChg()}})}
 /* ==================== แมตช์ออนไลน์: ตัวขับ ==================== */
-const nT=()=>performance.now()*.06,RWH=14,dOf=r=>cl(Math.round(r/33-1.2),1,6); // หน่วงปุ่มตามปิง (เฟรม)
+const nT=()=>performance.now()*.06,RWH=14,RWX=44, // โฮสต์รอปุ่มของเพื่อนกี่เฟรมก่อนถือว่ากดค้าง (ปรับตามความหน่วงของแต่ละคน ไม่เกิน RWX)
+ dOf=r=>cl(Math.round(r/33-1.2),1,6); // หน่วงปุ่มตามปิง (เฟรม)
 const cGR={duel:1.9,colo:1.75,raid:1.6};
 function roomCfg(){
  const R=RM,s=R.set,md=s.mode,n=rN(),L0=LVM[s.lvl]??s.lvl,mate=Math.max(L0,.62),hu=t=>R.slots.slice(t*3,t*3+3).some(q=>q.pid);if(md==='duel'&&s.pick)roomDoMix();rFix();
@@ -4979,25 +5017,33 @@ function roomGo(c){
  if(c.mode==='duel')setTimeout(()=>{if(NW===me)sfx('vs')},60);nWait('รอเพื่อนโหลด')}
 /* ---- เดินหนึ่งภาพ ---- */
 function nFrame(dt,hid){
- const N=NW,R=RM;if(!N||!R)return;
+ const N=NW,R=RM;if(!N||!R)return;nFt=performance.now();if(!nWk)nHid();
  if(!N.run){if(N.host){const L=R.peers.filter(p=>p.on);if(L.every(p=>p.ld)||performance.now()-N.t0>9000){N.run=1;N.fp=N.tick;nWait()}else nWait(`รอเพื่อนโหลด ${L.filter(p=>p.ld).length}/${L.length}`)}if(!N.run){audioTick(dt);if(!hid)draw(0);return}}
  let to;
  if(N.host){N.fp+=Math.min(dt,.1)*60;to=Math.floor(N.fp+.3);if(to>N.tick+6){N.fp-=to-N.tick-6;to=N.tick+6}hostFill(to);rSure();if(NW!==N)return;N.D=dOf(Math.min(110,R.peers.reduce((a,p)=>p.on&&p.id!==R.me?Math.max(a,p.rtt||0):a,0)))}
- else{const est=N.off+nT(),d=est-N.fp;if(Math.abs(d)>12)N.fp=est;else N.fp+=dt*60*(1+cl(d*.04,-.09,.09));to=Math.min(Math.floor(N.fp+.3),N.tick+14);N.D=dOf(R.rtt||40);if(est-N.tick>230){nResync();}}
- to=Math.max(N.tick,Math.min(to,N.CF+RW));const nw=to-N.tick,stall=!N.host&&Math.floor(N.fp+.3)>to+10;if(stall!==N.stl){N.stl=stall;N.stT=performance.now()}if(!N.host)nWait(stall&&performance.now()-N.stT>450?'รอสัญญาณจากโฮสต์':'');
+ else{const est=N.off+nT(),d=est-N.fp;if(Math.abs(d)>12)N.fp=est;else N.fp+=dt*60*(1+cl(d*.04,-.09,.09));to=N.tick+nStep(dt*60);N.D=dOf(R.rtt||40);if(est-N.tick>230)nResync()}
+ to=Math.max(N.tick,Math.min(to,N.CF+RW));const nw=to-N.tick;
  if(nw>0){nAuto();let ok=1;for(const i in N.devs||(N.devs=devsOf2())){const w=N.W[i],p=G.ps[i];if(!w||!w.my)continue;const v=(p.hum?nEnc(N.devs[i]):48)>>>0,k0=w.k,lim=to-1+N.D;w.pe=(w.pe|0)|v&NED;if(w.k<lim){rPut(+i,w.k+1,(v&~NED|w.pe)>>>0);w.pe=0;while(w.k<lim)rPut(+i,w.k+1,(v&~NED)>>>0)}}if(ok)clearEdges();
  }
  if(N.bad<N.tick||nw>0){if(!rRun(to)){nResync();}else{rSure();if(nw>0&&!NW)return}}else rSure();
  if(NW!==N)return; // จบแมตช์แล้วระหว่างนี้
  if(N.host)hostTick();if(PH)nTpSync();
- if(nw>0){N.pc=(N.pc||0)+1;if(N.host){for(const[id,E]of R.links){const P=rPeer(id);if(P&&P.on&&(!E.L.rly||N.pc%3===0))E.L.fast(pHost(P))}}else if(R.link&&(!R.link.rly||N.pc%3===0))R.link.fast(pGuest())}
+ const nTx=performance.now();if(nw>0||nTx-(N.txT||0)>33){N.txT=nTx;N.pc=(N.pc||0)+1;if(N.host){let nr=0;for(const[,E]of R.links)if(E.L.rly)nr++;for(const[id,E]of R.links){const P=rPeer(id),k=rlyK(E.L,N.pc,3+Math.max(0,nr-2));if(P&&P.on&&k>=0)E.L.fast(pHost(P),k)}}else if(R.link){const k=rlyK(R.link,N.pc,3);if(k>=0)R.link.fast(pGuest(),k)}}
  if(G.phase==='rally'&&G.strip&&G.strip.t<.5)G.strip=null;
  const frz=G.pause||N.npause;if(!frz)fxTick(G.cut||G.hs>0?dt*.12:dt*(.3+.7*tsc));audioTick(dt);if(!hid&&!NCF.nodraw){nSmooth(dt);draw(frz?0:dt);nUnsm()}}
+/* จังหวะเดินของแขก: ข้อมูลขาดช่วงก็เดินต่อไปก่อน ค่อยๆ ช้าลงเมื่อเดาไปไกล ไม่หยุดกึก พอข้อมูลกลับมาก็เร่งตามแบบนุ่มๆ ไม่กระโดด */
+function nStep(nd){
+ const N=NW,lag=N.tick-N.CF;if(N.lg===undefined)N.lg=lag;const SL=cl(N.lg*1.4+14,30,64);if(lag<=SL)N.lg+=(lag-N.lg)*.02;
+ const sp=lag<=SL?1:cl(1-(lag-SL)/(RW-SL)*.85,.15,1),bh=Math.floor(N.fp+.3)-N.tick;let st=bh<=nd+1.5?bh:Math.min(bh>90?14:Math.ceil(nd)+4,Math.max(Math.ceil(nd),Math.round(nd+(bh-nd)*.15)));
+ if(bh<-1){N.sl=Math.min(2,(N.sl||0)+nd*.55);st=Math.floor(N.sl);N.sl-=st} // เดินล้ำเวลาโฮสต์ไปนิด: ช้าลงครึ่งหนึ่งจนเวลาตรงกัน ไม่หยุดกึก
+ else if(sp<1){N.sl=Math.min(3,(N.sl||0)+nd*sp);st=Math.min(st,Math.floor(N.sl));N.sl-=Math.max(0,st)}else N.sl=0;
+ const bad=sp<.45,t=performance.now();if(bad!==!!N.stl){N.stl=bad;N.stT=t}nWait(bad&&t-N.stT>300?RM.away?'โฮสต์สลับไปแอปอื่นอยู่':RM.dropT?'สายหลุด กำลังต่อใหม่':'เน็ตสะดุด รอสัญญาณจากโฮสต์':'');return Math.max(0,st)}
+const rlyK=(L,n,s)=>!L.rly?0:n%s===0?0:n%s===s>>1?1:-1; // ทางสำรอง: ส่งห่างขึ้น สลับสองเจ้าเหลื่อมกัน (ตัวกลางฟรีจำกัดราว 50 ข้อความต่อวินาที)
 function nAuto(){ // เล่นคนเดียวในเครื่องนี้: หยิบคีย์บอร์ด จอย หรือแตะจอ อันไหนก็คุมตัวเดิมต่อได้เลย
  const N=NW,R=RM;if(!R||R.loc.length!==1)return;const D=N.devs||(N.devs=devsOf2()),k=Object.keys(D);if(k.length!==1)return;const i=k[0],cur=D[i],sw=d=>{D[i]=d;if(G.ps[i])G.ps[i].dev=d;(N.dv=N.dv||{})[i]=d;R.loc=[{...R.loc[0],dev:d}]};
  for(const d of PH?['g0','g1','g2','g3']:['k1','k2','g0','g1','g2','g3']){if(d===cur||d[0]==='g'&&!pads[+d[1]])continue;const q=read(d);if(q.mx||q.jh||q.hold||q.jump||q.hit||q.set||q.ult||q.dive){sw(d);return}}
  if(PH){if(TI.tw&&cur!=='tp')sw('tp');TI.tw=0}}
-function hostFill(to){const N=NW;for(let i=0;i<N.W.length;i++){const w=N.W[i],p=G.ps[i];if(!w||w.my||!p.hum)continue;const lim=w.gone?to+1:to-1-RWH;while(w.k<lim){w.fl=w.k+1;rPut(i,w.k+1,wAt(w,w.k+1))}}} // ปุ่มของใครมาช้าเกิน โฮสต์ถือว่ากดค้างเหมือนเดิม คนอื่นจะได้ไม่ต้องรอ
+function hostFill(to){const N=NW;for(let i=0;i<N.W.length;i++){const w=N.W[i],p=G.ps[i];if(!w||w.my||!p.hum)continue;const P=rPeer(w.pid),lim=w.gone?to+1:to-1-cl(Math.ceil((P&&P.lm||0)+5),RWH,RWX);while(w.k<lim){w.fl=w.k+1;rPut(i,w.k+1,wAt(w,w.k+1))}}} // ปุ่มของใครมาช้าเกิน โฮสต์ถือว่ากดค้างเหมือนเดิม คนอื่นจะได้ไม่ต้องรอ
 const devsOf2=()=>{const d={};G.ps.forEach((p,i)=>{if(!p.rem&&!p.raid&&NW.W[i]&&NW.W[i].my)d[i]=p.dev==='ai'?(NW.dv||{})[i]||'k1':p.dev});return d};
 function nTpSync(){const p=tpP();if(!p)return;if(TI.arm&&TI.arm.id!==undefined&&p.aid===TI.arm.id&&!p.tA)TI.arm=null;if(TI.pre&&TI.pre.id!==undefined&&p.pid2===TI.pre.id&&!p.tP)TI.pre=null}
 /* ---- ภาพนุ่ม: ตัวของเพื่อนกับลูกที่ถูกแก้ตำแหน่ง ค่อยๆ เลื่อนเข้าที่แทนการกระโดด ---- */
@@ -5014,9 +5060,10 @@ function pGuest(){const N=NW,B=new Bw;pHd(B,RM,2);B.u8(RM.mid&255);B.u32(N.tick)
 function nPkt(id,b){
  const R1=RM;if(!R1||b.length<11)return;const P=R1.host?rPeer(id):R1;if(!P)return;const B=new Br(b),ty=B.u8(),ts=B.u32(),te=B.u32(),th=B.u16();P.last=Date.now();P.rts=ts;P.rta=performance.now();
  if(te){const r=(u32n()-te-th)|0;if(r>=0&&r<6000)P.rtt=P.rtt?P.rtt+(r-P.rtt)*(r<P.rtt?.12:.05):r}if(ty===3||!NW||!G.net||!NW.on)return;if(B.u8()!==(R1.mid&255)||B.left<4)return;const now=B.u32(),N=NW;
- if(ty===2&&R1.host){P.ack=Math.max(P.ack,B.u32()-1);P.now=now;const n=B.u8();for(let j=0;j<n;j++)rdSlot(B,(i,t,v)=>{const w=N.W[i],s=RM.slots[i];if(!w||w.my||w.pid!==id)return;if(t<=w.k){if(t<=(w.fl??-1)&&t>(w.lt??-1)&&v&NED){w.late=(w.late|0)|v&NED;w.lt=t}return}if(t!==w.k+1)return;if(w.late){v|=w.late;w.late=0}rPut(i,t,v)});return}
+ if(ty===2&&R1.host){P.ack=Math.max(P.ack,B.u32()-1);P.now=now;const n=B.u8();for(let j=0;j<n;j++)rdSlot(B,(i,t,v)=>{const w=N.W[i],s=RM.slots[i];if(!w||w.my||w.pid!==id)return;if(t<=w.k){if(t<=(w.fl??-1)&&t>(w.lt??-1)&&v&NED){w.late=(w.late|0)|v&NED;w.lt=t}return}if(t!==w.k+1)return;if(w.late){v|=w.late;w.late=0}rPut(i,t,v)});let lt=-99;N.W.forEach((w,i)=>{if(w&&w.pid===id&&!w.gone&&G.ps[i]&&G.ps[i].hum)lt=Math.max(lt,N.tick-w.k)});if(lt>-99)P.lm=lt>(P.lm||0)?(P.lm||0)+(lt-(P.lm||0))*.4:P.lm-(P.lm-lt)*.008;return}
  if(ty===1&&!R1.host){
-  const s=now+(P.rtt||0)*.03-nT();if(!N.run){N.run=1;N.off=s;N.fp=Math.max(N.tick,now);N.ob=0;nWait('')}else if(Math.abs(s-N.off)>14){if(++N.ob>6){N.off=s;N.ob=0}}else{N.ob=0;N.off+=(s-N.off)*.06}
+  const s=now+(P.rtt||0)*.03-nT();const tn=performance.now();if(!N.run){N.run=1;N.off=N.o1=N.o2=s;N.oT=tn;N.fp=Math.max(N.tick,now);nWait('')}else{if(s>N.o1)N.o1=s;if(tn-N.oT>700){N.o2=N.o1;N.o1=s;N.oT=tn}const d=Math.max(N.o1,N.o2)-.6-N.off;N.off+=Math.abs(d)>40?d:cl(d*.06,-.25,.6)} // เวลาของโฮสต์ เชื่อแพ็กเกจที่มาไวสุดในช่วงหลัง แพ็กเกจที่ค้างท่อมาไม่ทำให้นาฬิกาแกว่ง
+ 
   const ht=B.u32(),hh=B.u32(),ev=B.u16(),n=B.u8();N.evN=Math.max(N.evN,ev);
   for(let j=0;j<n;j++)rdSlot(B,(i,t,v)=>{const w=N.W[i];if(!w)return;if(w.my){if(t<=w.ek)return;if(t!==w.ek+1)return;w.ek=t;if(t>w.k||w.a[t&255]!==v>>>0)rPut(i,t,v)}else rPut(i,t,v)});
   if(ht&&ht!==N.chk&&ht<=N.CF+1&&N.hs.has(ht)){N.chk=ht;if(N.hs.get(ht)!==hh){N.dsy=(N.dsy||0)+1;nResync('hash')}}}}
@@ -5024,14 +5071,14 @@ let nRsT=0;function nResync(){if(!RM||RM.host||performance.now()-nRsT<1500)retur
 /* ---- เหตุการณ์จากโฮสต์: กำหนดล่วงหน้าไม่กี่เฟรม ทุกเครื่องทำเฟรมเดียวกัน ---- */
 function evPush(e,d=6){const N=NW,at=N.tick+d;N.evN++;N.evS=N.evN;evSlot(at,e);rEv(at,e);rAll({t:'ev',n:N.evN,at,e})}
 function evSlot(at,e){if(e.k!=='hu')return;const N=NW;let w=N.W[e.i];if(!w){w=N.W[e.i]={k:at-1,ek:at-1,a:new Uint32Array(256).fill(48),u:new Uint32Array(256).fill(48)}}else{while(w.k<at-1){w.k++;w.a[w.k&255]=48}w.ek=Math.max(w.ek,at-1)}w.pid=e.pid;w.gone=0;w.my=e.pid===RM.me;w.nh=1;if(w.my){(N.dv=N.dv||{})[e.i]=(RM.loc[e.li]||RM.loc[0]).dev;N.devs=null;w.k=w.ek}}
-function guestEv(m){const N=NW;if(!N||!G.net||!N.on||m.n<=N.evS){return}N.evS=m.n;N.evN=Math.max(N.evN,m.n);if(m.at<N.tick-30){nResync();return}evSlot(m.at,m.e);if(m.e.k==='hu'&&m.e.pid===RM.me)m.e.d=(RM.loc[m.e.li]||RM.loc[0]).dev;rEv(m.at,m.e)}
+function guestEv(m){const N=NW;if(!N||!G.net||!N.on||m.n<=N.evS){return}N.evS=m.n;N.evN=Math.max(N.evN,m.n);if(m.at<N.tick-RW){nResync();return}evSlot(m.at,m.e);if(m.e.k==='hu'&&m.e.pid===RM.me)m.e.d=(RM.loc[m.e.li]||RM.loc[0]).dev;rEv(m.at,m.e)}
 /* ---- งานของโฮสต์ระหว่างเล่น ---- */
 function hostTick(){const N=NW,R=RM;for(let i=0;i<N.W.length;i++){const w=N.W[i];if(w&&w.pid===undefined){const s=N.cfg.slots[i];w.pid=s?s.pid:''}}
  if(!G.pks){N.pkT=0;return}const t=performance.now();N.pkT=N.pkT||t;if(R.pv?t>R.pv.end:t-N.pkT>(pvSeat().length?45000:2500)){if(!R.pv)R.pv={v:{x:Math.random()*G.pks.l.length|0}};N.pkT=t;pvEnd()}} // ไม่มีใครเลือกนานเกินไป สุ่มให้
 const pvSeat=()=>[...new Set(RM.slots.slice(0,3).filter(s=>s.pid&&(rPeer(s.pid)||{}).on).map(s=>s.pid))];
 function hostAI(id){const N=NW;for(let i=0;i<N.W.length;i++){const w=N.W[i];if(w&&(w.pid??(N.cfg.slots[i]||{}).pid)===id&&!w.gone){w.gone=1;evPush({k:'ai',i,l:Math.max(.62,(N.cfg.slots[i]||{}).lvl||0),pid:id})}}}
 function hostSnap(id){ // ส่งเกมทั้งสถานะให้คนที่เพิ่งเข้ามา แล้วคืนช่องให้
- const N=NW,E=RM.links.get(id),P=rPeer(id);if(!E||!P||!N||!G.net)return;let s,q=N.Q[(N.CF+1)&31];if(N.CF+1<N.tick&&q&&q.t===N.CF+1){const cur=qSave(),t=N.tick;qLoad(q.S);N.tick=q.t;s=nSnap();qLoad(cur);N.tick=t}else s=nSnap();
+ const N=NW,E=RM.links.get(id),P=rPeer(id);if(!E||!P||!N||!G.net)return;let s,q=qAt(N.CF+1);if(N.CF+1<N.tick&&q){const cur=qSave(),t=N.tick;qLoad(q.S);N.tick=q.t;s=nSnap();qLoad(cur);N.tick=t}else s=nSnap();
  const nm={};G.ps.forEach((p,i)=>{if(p.hum)nm[i]=p.nm});P.ack=s.k-1;E.L.msg({t:'snap',cfg:N.cfg,s,n:N.evN,ev:[...N.EV].filter(([t])=>t>=s.k),nm,mid:RM.mid,w:N.W.map(w=>w?w.pid:null)});
  RM.slots.slice(0,rN()).forEach((q,i)=>{const w=N.W[i];if(q.pid===id&&(!G.ps[i].hum||w&&w.gone)){const l=P.loc[q.li]||{};evPush({k:'hu',i,pid:id,li:q.li,nm:P.nm+(q.li?' '+(q.li+1):''),t:l.tch?1:0,a:l.tas??2,o:l.one?1:0,h:l.help?1:0},10)}})}
 function guestSnap(m){
@@ -5050,8 +5097,8 @@ nVotes=()=>{nPvT();const v=(RM&&RM.pv||{}).v||{};[...$('kC').children].forEach((
 const nPvT=()=>{const R=RM;if(!R||!G.run||!G.pks)return;const v=R.pv&&R.pv.v,n=v?Object.keys(v).length:0,m=pvSeat().length,x=`หัวใจ ${G.run.life}/${G.run.max}  `+(n?`โหวตแล้ว ${n}/${m} เหลือ ${Math.max(0,Math.ceil((R.pv.end-performance.now())/1000))} วิ`:m>1?'ทุกคนโหวตคนละใบ ใบที่เสียงเยอะสุดได้ไป':'');if($('kP').textContent!==x)$('kP').textContent=x};
 nSaveRun=r=>{if(!RM||!RM.host)return;const L=(S.nrun||[]).slice();while(L.length<4)L.push(null);L[r.lv|0]={...r,mod:undefined};S.nrun=L;save()};
 /* ---- จบแมตช์ ---- */
-nOver=()=>{const N=NW;if(!N)return;$('nPg').hidden=true;if(RM&&RM.host)for(const[id,E]of RM.links){const P=rPeer(id);if(P)E.L.msg({t:'fk',b:b64(pHost(P))})}N.on=0;N.run=0;fxOn(0);if(RM){RM.fs=N.cfg.mode==='duel'&&N.cfg.sets>1?[...N.sets]:null;const A=G.raid,l3=A?A.lv%3:0;RM.nx=A&&A.over>0&&l3<2?l3+1:null}if(RM&&RM.host){RM.st='over';for(const p of RM.peers){p.ag=0}rPush()}if(RM)RM.st='over';if(G.run&&RM&&RM.host&&S.nrun)S.nrun[G.run.lv|0]=null;G.net=0;NW=null;finUI()};
-function nStop(){$('nPg').hidden=true;NW=null;fxOn(0);G.net=0;G.pause=false;G.live=false;nWait('');$('perk').hidden=$('box').hidden=true;toMenu();if(RM)netUI()}
+nOver=()=>{const N=NW;if(!N)return;$('nPg').hidden=true;if(RM&&RM.host)for(const[id,E]of RM.links){const P=rPeer(id);if(P)E.L.msg({t:'fk',b:b64(pHost(P))})}N.on=0;N.run=0;fxOn(0);if(RM){RM.fs=N.cfg.mode==='duel'&&N.cfg.sets>1?[...N.sets]:null;const A=G.raid,l3=A?A.lv%3:0;RM.nx=A&&A.over>0&&l3<2?l3+1:null}if(RM&&RM.host){RM.st='over';for(const p of RM.peers){p.ag=0}rPush()}if(RM)RM.st='over';if(G.run&&RM&&RM.host&&S.nrun)S.nrun[G.run.lv|0]=null;G.net=0;NW=null;nHid();finUI()};
+function nStop(){$('nPg').hidden=true;NW=null;nHid();fxOn(0);G.net=0;G.pause=false;G.live=false;nWait('');$('perk').hidden=$('box').hidden=true;toMenu();if(RM)netUI()}
 function roomBack(){const R=RM;if(!R||!R.host)return;R.st='lobby';for(const p of R.peers){p.rdy=p.id===R.me?1:0;p.ag=0}rAll({t:'rm',r:rPub()});nStop();netUI()}
 /* ---------- QR (โหมดไบต์ ระดับ M เวอร์ชัน 1-6 พอสำหรับลิงก์ห้อง) ---------- */
 function qrOf(txt){
@@ -5084,7 +5131,7 @@ const RSET=[ // [คีย์, ชื่อ, ตัวเลือก, โหม
  ['spd','ความเร็วเกม',()=>[[.9,'ช้าลงหน่อย'],[1.05,'ปกติ'],[1.2,'เร็ว'],[1.35,'เดือด']],''],['cut','คัตอินไม้ตาย',()=>[[1,'สั้น ลื่น'],[2,'เต็มจอ'],[0,'ไม่หยุดเกม']],''],['sv','เวลาเสิร์ฟ',()=>[[8,'8 วินาที'],[14,'14 วินาที'],[30,'30 วินาที']],''],
  ['st','พลังทีมตอนรับ',()=>[[1,'ปกติ'],[.6,'อึดขึ้น'],[1.5,'เปราะ'],[0,'ไม่มีรับแตก']],''],['hc0','แต้มต่อทีมน้ำเงิน',()=>RPV.hc0.map(v=>[v,v?'+'+v:'ไม่มี']),'duel'],['hc1','แต้มต่อทีมแดง',()=>RPV.hc0.map(v=>[v,v?'+'+v:'ไม่มี']),'duel']];
 let nuT=0,nSh=null,nBt=0;const netUI=()=>{if(!nuT)nuT=setTimeout(()=>{nuT=0;try{nDraw()}catch(e){console.error(e)}},16)};
-function nOpen(){audio();$('menu').hidden=true;$('net').hidden=false;if(PH)phFit();sfx('uigo');netUI()}
+function nOpen(){audio();if(NETON)tnProbe();$('menu').hidden=true;$('net').hidden=false;if(PH)phFit();sfx('uigo');netUI()}
 function nClose(){if(RM)roomLeave(1);$('net').hidden=true;nSheet();$('menu').hidden=false;if(PH)phFit();menu();sfx('ui')}
 const nToast=t=>{const e=nEl('p','',t);$('nTo').className=shown('net')?'lb':'';$('nTo').append(e);while($('nTo').children.length>3)$('nTo').firstChild.remove();setTimeout(()=>e.remove(),3200)};
 let nWs='';function nWait(t=''){if(t===nWs)return;nWs=t;$('nW').hidden=!t;$('nWt').textContent=t}
@@ -5097,6 +5144,9 @@ function nDraw(){
  if(!R){if(document.activeElement!==$('nNm'))$('nNm').value=S.nm;$('nHx').hidden=NETON;for(const b of $('nHome').querySelectorAll('button,input'))b.disabled=!NETON;return}
  if(msg){const lost=R.st==='lost';$('nMt').textContent=R.msg||'กำลังต่อสาย';$('nSp').hidden=lost;$('nRe').hidden=!lost;$('nMh').textContent=lost?'ถ้ายังเข้าไม่ได้ ลองสลับระหว่าง Wi-Fi กับเน็ตมือถือ แล้วเช็กว่าโฮสต์ยังเปิดหน้าห้องอยู่':R.hint||'ปกติใช้เวลาไม่กี่วินาที';return}
  nRoomUI()}
+const LKN=['','ต่อตรง','ผ่านตัวช่วย','ทางสำรอง']; // สายของแต่ละคนกับโฮสต์: 1 ต่อตรง 2 ผ่านเซิร์ฟเวอร์ช่วย 3 ทางสำรอง
+const lkK=L=>!L||L.st!=='open'?0:L.rly?3:L.tn?2:1;
+function lkOf(p){const R=RM;if(R.host)return p.id===R.me?0:lkK((R.links.get(p.id)||{}).L);if(p.id===R.hostId)return lkK(R.link);if(p.id===R.me)return 0;return p.rly?3:p.tn?2:1}
 function nRoomUI(){
  const R=RM,s=R.set,n=rN(),H=R.host,me=rPeer(R.me)||{},lob=R.st==='lobby';$('nCn').textContent=R.code.slice(0,3)+' '+R.code.slice(3);const on=R.peers.filter(p=>p.on);
  $('nRm').className='nrm '+s.mode+(H?' host':'');for(const b of $('nMd').children){b.setAttribute('aria-pressed',b.dataset.v===s.mode);b.disabled=!H||!lob}
@@ -5104,13 +5154,15 @@ function nRoomUI(){
  for(let i=0;i<6;i++){const e=nKd[i];e.hidden=i>=n;if(i>=n)continue;const q=R.slots[i],P=q.pid?rPeer(q.pid):null,mine=q.pid===R.me,ch=byId[q.ch];loadSmall(ch.id);const cw=Math.min(e.c.parentNode.clientWidth||110,400),ld=PH&&$('app').classList.contains('land');pArt(e.c,ch,i<3?HOME.c:AWAY.c,cw,ld?62:PH?Math.max(60,Math.round(cw*.82)):innerWidth>900?Math.round(n<6?cl(innerHeight-424,90,cw*.8):cl((innerHeight-456)/2,72,cw*.56)):Math.round(cw*(n<6?.8:.56)),.5,ld?.42:.46);
   e.className='nk'+(mine?' me':'')+(P?' hu':q.lk?' lk':' bot')+(ch.ur?' ur':'')+(P&&P.rdy?' rd':'')+(P&&!P.on?' off':'');e.b.textContent=ch.n;const lv=q.lv??s.lvl;
   e.n.textContent=P?P.nm+(q.li?' '+(q.li+1):''):q.lk?'ล็อกไว้ให้บอท':n===6?'บอท '+(LVN[lv]||'')+(q.lv!=null?'*':''):'บอทช่วยเล่น';e.s.textContent=P?!P.on?'หลุด กำลังรอ':P.id===R.hostId||P.id===(H?R.me:'')?'โฮสต์':P.rdy?'พร้อม':'ยังไม่พร้อม':lob&&!q.lk?'แตะเพื่อนั่ง':'';e.o.hidden=!lob||!(H||mine)}
- $('nPl').replaceChildren(...on.map(p=>{const e=nEl('span',p.id===R.me?'me':'',p.nm);e.append(nEl('small','',PFN[p.pf]+(p.id===R.me?'':(H?rPeer(p.id).rtt:p.id===R.hostId?R.rtt:p.rtt)>0?' '+Math.round(H?p.rtt:p.id===R.hostId?R.rtt:p.rtt)+' ms':'')+(p.rly?' ทางสำรอง':'')));return e}));
+ $('nPl').replaceChildren(...on.map(p=>{const e=nEl('span',p.id===R.me?'me':'',p.nm);e.append(nEl('small','',PFN[p.pf]+(p.id===R.me?'':(H?rPeer(p.id).rtt:p.id===R.hostId?R.rtt:p.rtt)>0?' '+Math.round(H?p.rtt:p.id===R.hostId?R.rtt:p.rtt)+' ms':'')));const k=lkOf(p);if(k)e.append(nEl('small','lk'+k,LKN[k]));return e}));
  for(const e of nRw){const[k,,f,m]=e.d;e.hidden=!!m&&m!==s.mode||(k==='lvl'&&false);if(e.hidden)continue;const L=f(),key=L.join()+H+lob;if(e.key!==key){e.key=key;e.q.replaceChildren(...L.map(([v,t])=>{const o=nEl('option','',t);o.value=v;return o}))}if(document.activeElement!==e.q||!H)e.q.value=String(s[k]);e.q.disabled=!H||!lob}
  $('nHb').hidden=!H;$('nLk').textContent=s.lock?'เปิดรับคนเข้าห้อง':'ล็อกห้อง';$('nLg').replaceChildren(...R.log.slice(PH?-4:-2).map(t=>nEl('p','',t)));
  const seat=rMine().length,wait=on.filter(p=>p.id!==R.me&&!p.rdy&&R.slots.slice(0,n).some(q=>q.pid===p.id)).length,g=$('nGo');$('nUp').hidden=!seat||!lob;$('nAd').hidden=PH||!lob||!seat;
  if(!lob){g.textContent=R.st==='play'?'กำลังแข่งอยู่':'รอโฮสต์';g.disabled=true}else if(H){g.textContent=wait?`เริ่มเลย (รออีก ${wait})`:'เริ่มแข่ง';g.disabled=!R.slots.slice(0,n).some(q=>q.pid)}else{g.textContent=me.rdy?'ยกเลิกพร้อม':'พร้อม';g.disabled=!seat}g.classList.toggle('alt',!H&&!!me.rdy);
  $('nHn').textContent=lob?H?on.length<2?'ส่งรหัสหรือลิงก์ให้เพื่อน แล้วรอเพื่อนเข้ามา':'':me.rdy?'รอโฮสต์กดเริ่ม':seat?'เลือกตัวแล้วกดพร้อม':'แตะช่องว่างเพื่อลงเล่น หรือนั่งดูก็ได้':'';
- if(lob&&H&&Date.now()-R.t0>5000&&!R.sig.up)$('nHn').textContent='ยังต่อเซิร์ฟเวอร์จับคู่ไม่ได้ เช็กอินเทอร์เน็ตก่อน เพื่อนจะยังเข้าห้องไม่ได้';else if(!H&&R.away)$('nHn').textContent='โฮสต์สลับไปแอปอื่นอยู่ รอสักครู่'}
+ if(lob&&H&&Date.now()-R.t0>5000&&!R.sig.up)$('nHn').textContent='ยังต่อเซิร์ฟเวอร์จับคู่ไม่ได้ เช็กอินเทอร์เน็ตก่อน เพื่อนจะยังเข้าห้องไม่ได้';else if(!H&&R.away)$('nHn').textContent='โฮสต์สลับไปแอปอื่นอยู่ รอสักครู่';
+ else if(lob){ // สายไม่ค่อยดี: บอกทางแก้ตรงนี้เลย
+  const bad=H?on.filter(p=>p.id!==R.me&&(lkOf(p)===3||p.rtt>220)):lkK(R.link)===3||R.rtt>220?[me]:[];if(bad.length&&on.length>1)$('nHn').textContent=H?`สายกับ ${bad.map(p=>p.nm).slice(0,2).join(' กับ ')} ยังช้าอยู่ ลองให้ใช้ Wi-Fi หรือแตะช่องของเขาแล้วให้เป็นโฮสต์แทน`:'สายกับโฮสต์ยังช้าอยู่ ลองใช้ Wi-Fi หรือสลับไปเน็ตมือถือ แล้วเข้าห้องใหม่'}}
 const LVN={.1:'ง่าย',.4:'กลาง',.7:'ยาก',.95:'โหด'};
 /* ---- เมนูของแต่ละช่อง ---- */
 function nSheet(t,L){const e=$('nSh');if(!L){e.hidden=true;return}$('nSt').textContent=t;$('nSl').replaceChildren(...L.filter(Boolean).map(([x,f,c])=>{const b=nEl('button','sub'+(c?' '+c:''),x);b.onclick=()=>{nSheet();sfx('ui');f()};return b}));$('nSc').hidden=true;e.firstElementChild.classList.remove('qr');e.hidden=false}
@@ -5120,13 +5172,20 @@ function nPick(i){pickNet=1;openPick(i)}
 function nMore(i){
  const R=RM,q=R.slots[i],H=R.host,mine=q.pid===R.me,P=q.pid?rPeer(q.pid):null,ch=byId[q.ch];
  nSheet(`${i<3?rN()<6?'ทีมเรา':'ทีมน้ำเงิน':'ทีมแดง'} ${POS[i%3].n}`,[mine||H&&!P?['เลือกตัวละคร (ตอนนี้ '+ch.n+')',()=>nPick(i)]:0,mine||H&&!P?['สุ่มตัวละคร',()=>nDo({a:'rnd',i})]:0,mine?['ลุกจากช่องนี้',()=>nDo({a:'up',li:q.li})]:0,
-  !mine&&!P&&!q.lk?['นั่งช่องนี้',()=>nDo({a:'sit',i,li:0})]:0,H&&!P&&rN()===6?['ฝีมือบอท: '+(q.lv==null?'ตามห้อง':LVN[q.lv])+' (แตะเพื่อเปลี่ยน)',()=>{nDo({a:'lv',i});setTimeout(()=>nMore(i),60)}]:0,H&&!P?[q.lk?'ปลดล็อกช่องนี้':'ล็อกไว้ให้บอทเล่น',()=>nDo({a:'lk',i})]:0,H&&rN()===6?['สลับกับตำแหน่งเดียวกันอีกทีม',()=>nDo({a:'mv',i,to:i<3?i+3:i-3})]:0,H&&P&&!mine?['เชิญ '+P.nm+' ออกจากห้อง',()=>nDo({a:'kick',id:P.id}),'bad']:0])}
+  !mine&&!P&&!q.lk?['นั่งช่องนี้',()=>nDo({a:'sit',i,li:0})]:0,H&&!P&&rN()===6?['ฝีมือบอท: '+(q.lv==null?'ตามห้อง':LVN[q.lv])+' (แตะเพื่อเปลี่ยน)',()=>{nDo({a:'lv',i});setTimeout(()=>nMore(i),60)}]:0,H&&!P?[q.lk?'ปลดล็อกช่องนี้':'ล็อกไว้ให้บอทเล่น',()=>nDo({a:'lk',i})]:0,H&&rN()===6?['สลับกับตำแหน่งเดียวกันอีกทีม',()=>nDo({a:'mv',i,to:i<3?i+3:i-3})]:0,H&&P&&!mine&&P.on?['ให้ '+P.nm+' เป็นโฮสต์แทน',()=>nDo({a:'give',id:P.id})]:0,H&&P&&!mine?['เชิญ '+P.nm+' ออกจากห้อง',()=>nDo({a:'kick',id:P.id}),'bad']:0])}
 function nShare(){const u=nUrl(),e=$('nSh');nSheet('ชวนเพื่อนเข้าห้อง '+RM.code.slice(0,3)+' '+RM.code.slice(3),[u?['คัดลอกลิงก์ห้อง',()=>nCopy(u)]:0,['คัดลอกรหัสห้อง',()=>nCopy(RM.code)],u&&navigator.share?['ส่งผ่านแอปแชต',()=>navigator.share({title:'Spike!',text:'มาตบกัน! รหัสห้อง '+RM.code,url:u}).catch(()=>{})]:0,H1()?['ล็อกห้องไว้ก่อน',()=>nDo({a:'set',k:'lock',v:RM.set.lock?0:1})]:0]);const c=$('nSc');c.hidden=!u||!qrDraw(c,u,7);e.firstElementChild.classList.toggle('qr',!c.hidden);e.hidden=false}
 const H1=()=>RM&&RM.host;
 async function nCopy(t){try{await navigator.clipboard.writeText(t);nToast('คัดลอกแล้ว ส่งให้เพื่อนได้เลย')}catch(e){prompt('คัดลอกข้อความนี้ส่งให้เพื่อน',t)}}
 function nLocals(){ // เพิ่มคนเล่นในเครื่องเดียวกัน
  const R=RM,used=R.loc.map(l=>l.dev),ds=Object.keys(DEV).filter(d=>d!=='ai'&&d!=='tp'&&!used.includes(d)&&(d[0]==='k'||pads[+d[1]])),set=L=>{R.loc=L;nDo({a:'loc',L});if(R.host)netUI()};
  nSheet('คนเล่นในเครื่องนี้',[...R.loc.map((l,i)=>[R.loc.length<2?'คนที่ 1 ใช้คีย์บอร์ดหรือจอยก็ได้ สลับเองตามที่จับ':`คนที่ ${i+1} ใช้${DEV[l.dev]}${i?' (แตะเพื่อเอาออก)':''}`,()=>{if(i)set(R.loc.filter((_,j)=>j!==i))}]),...ds.map(d=>['เพิ่มอีกคน ใช้'+DEV[d],()=>{if(R.loc.length<4)set([...R.loc,{dev:d,tch:0,help:0}])}]),!ds.length?['ต่อจอยแล้วกดปุ่มบนจอยก่อน จะเพิ่มคนได้อีก',()=>{}]:0])}
+/* ---- เช็กเน็ตของเครื่องนี้ ---- */
+async function nChk(){
+ nSheet('เช็กเน็ตของเครื่องนี้',[]);const L=$('nSl'),row=(a,b,k)=>{const p=nEl('p','nck '+(k||''));p.append(nEl('span','',a),nEl('b','',b));return p},R=[row('ต่อตรงกับเพื่อน','กำลังลอง'),row('ตัวช่วยต่อสาย','กำลังลอง'),row('ทางสำรอง','กำลังลอง'),row('ความนิ่ง','กำลังลอง')],set=(i,b,k)=>{R[i].lastChild.textContent=b;R[i].className='nck '+k},V=nEl('p','nckv','ใช้เวลาไม่กี่วินาที');L.replaceChildren(...R,V);$('nSk').textContent='ปิด';
+ const nat=(async()=>{await iceReady();const q=await natTry();set(0,q.n===1||!q.n&&q.v6?'ได้':q.n>1?'ยาก เน็ตนี้เปลี่ยนช่องทางตลอด':'ไม่ได้ เครือข่ายปิดกั้น',q.n===1||!q.n&&q.v6?'q0':q.n?'q1':'q2');return q.n===1||!q.n&&q.v6})();
+ const tn=(async()=>{tnP=null;const l=await tnProbe(),m=l[0]?Math.round(l[0].ms/2):0;set(1,m?'ใช้ได้ ราว '+m+' ms':'ใช้ไม่ได้',m?m<130?'q0':'q1':'q2');return m})();
+ const mq=(async()=>{const M=NCF.mq.map(u=>new Mq(u,()=>{}));let H=[];for(let i=0;i<30&&!M.some(q=>q.rt);i++)await slp(150);await slp(500);const b=M.filter(q=>q.ok&&q.rt).sort((x,y)=>x.rt-y.rt)[0];if(b){b.po=r=>H.push(r);for(let i=0;i<14;i++){b.pt=0;b.ping();await slp(210)}await slp(500)}const r=b?Math.round(b.rt):0;for(const q of M)q.close();set(2,r?'ใช้ได้ ราว '+r*2+' ms':'ใช้ไม่ได้',r?r<130?'q0':'q1':'q2');H.sort((x,y)=>x-y);const j=H.length>5?Math.round(H[Math.floor(H.length*.9)]-H[0]):-1,ls=b?14-H.length:14;set(3,j<0||ls>3?'สะดุดบ่อย':j<40?'นิ่งดี':j<120?'แกว่งนิดหน่อย '+j+' ms':'แกว่งมาก '+j+' ms',j<0||ls>3||j>=120?'q2':j<40?'q0':'q1');return[r,j,ls]})();
+ const[a,b,[c,j,ls]]=await Promise.all([nat,tn,mq]);V.textContent=!b&&!c&&!a?'เครื่องนี้ต่อเน็ตไม่ได้ หรือเครือข่ายปิดกั้นไว้':j<0||ls>3||j>=120?'เน็ตยังไม่นิ่ง อยู่ใกล้เราเตอร์หรือใช้สาย LAN จะดีขึ้น ให้เพื่อนที่เน็ตนิ่งกว่าเป็นโฮสต์':a?'เครื่องนี้เหมาะเป็นโฮสต์':b?'เล่นได้ แต่ให้คนที่ใช้เน็ตบ้านเป็นโฮสต์จะลื่นกว่า':'เล่นได้แต่หน่วง ถ้ามี Wi-Fi บ้านให้ใช้แทนเน็ตนี้'}
 /* ---- เมนูระหว่างแข่ง ---- */
 function nMenu(){
  if(shown('box')){$('box').hidden=true;return}if(!RM||!NW)return;const t=rMine()[0],tm=t===undefined?-1:t>2?1:0,can=tm>=0&&G.to&&G.to[tm]&&(G.phase==='serve'||G.phase==='point')&&!G.run&&!G.raid;
@@ -5136,7 +5195,7 @@ function nMenu(){
 function nBoxBtns(){ // ปุ่มท้ายแมตช์
  const R=RM,H=R.host,ag=R.peers.filter(p=>p.on&&p.id!==(H?R.me:R.hostId)&&p.ag).length,me=rPeer(R.me)||{};const nx=R.set.mode==='raid'&&R.nx!=null;$('xGo').textContent=H?(nx?'ไปต่อ ระดับ'+RAID[R.set.rbs*3+R.nx].n:'เล่นอีกตา ทีมเดิม')+(ag?` (เพื่อนอยากต่อ ${ag})`:''):me.ag?'รอโฮสต์เลือก':nx?'อยากไปต่อ':'อยากเล่นอีกตา';$('xSh').hidden=!H;$('xSh').textContent='สุ่มใหม่หมด';$('xMenu').textContent=H?'กลับห้อง':'ออกจากห้อง';$('xGo').disabled=!H&&!!me.ag}
 function nHud(){ // เรียกทุกภาพระหว่างแข่ง
- const R=RM;if(!R||!NW)return;if(performance.now()-nBt>900){nBt=performance.now();$('bPt').textContent='เมนู';const r=R.host?Math.max(0,...R.peers.filter(p=>p.on&&p.id!==R.me).map(p=>p.rtt||0)):R.rtt||0,e=$('nPg');e.hidden=false;e.textContent=r?Math.round(r)+' ms':'';e.className=r>170?'bad':r>90?'mid2':''}
+ const R=RM;if(!R||!NW)return;if(performance.now()-nBt>900){nBt=performance.now();$('bPt').textContent='เมนู';const r=R.host?Math.max(0,...R.peers.filter(p=>p.on&&p.id!==R.me).map(p=>p.rtt||0)):R.rtt||0,e=$('nPg');e.hidden=false;const k=R.host?Math.max(0,...[...R.links.values()].map(E=>lkK(E.L))):lkK(R.link);e.textContent=r?(k>1?LKN[k]+' ':'')+Math.round(r)+' ms':'';e.className=r>220?'bad':r>110?'mid2':''}
  if(G.pks)nPvT();const now=performance.now();for(const p of G.ps){const q=p.hum&&p.pid&&NEMO[p.pid];if(!q)continue;const a=(now-q.t)/1000;if(a>2.6)continue;const[x,y]=scr(p.x,p.z+178*p.k+GY-p.py),u=a<.12?a/.12:a>2.3?(2.6-a)/.3:1;c.save();c.globalAlpha=cl(u,0,1);c.font=`800 ${24*UX}px ${FONT}`;const w=c.measureText(q.x).width+26*UX,X1=cl(x,w/2+8,W-w/2-8),h=38*UX;c.fillStyle='#f8f5fc';c.beginPath();c.roundRect(X1-w/2,y-h,w,h,10);c.fill();c.beginPath();c.moveTo(x-9,y-2);c.lineTo(x+9,y-2);c.lineTo(x,y+11);c.fill();c.fillStyle='#17111f';c.textAlign='center';c.textBaseline='middle';c.fillText(q.x,X1,y-h/2+1);c.restore()}}
 function setCard(k){ // จบเซ็ต (หลายเซ็ต)
  const a=k.a,t=k.t,u=Math.min(1,t/.16,(k.dur-t)/.16);if(u<=0)return;c.save();c.globalAlpha=.72*u;c.fillStyle='#05030a';c.fillRect(0,0,W,H);c.globalAlpha=u;c.translate(W/2,330);c.transform(1,-.05,0,1,0,0);const col=a.w?AWAY.c:HOME.c;c.fillStyle='#0b0813';c.fillRect(-W,-122,W*2,244);const so=eSoft(),q=so?.34:.12;c.fillStyle=lt(dk(col,q),.25);c.fillRect(-W,-114*u,W*2,228*u);c.fillStyle=grad(c,-W/2,0,W/2,0,[0,dk(col,.72)],[.5,dk(col,q)],[1,dk(col,.72)]);c.fillRect(-W,-110*u,W*2,220*u);text(`จบเซ็ต ${a.n}`,0,-70,30,'#ffe14a','center',7,800,c,'italic');text(`${G.teams[a.w].n}ชนะ ${Math.max(...a.sc)} : ${Math.min(...a.sc)}`,0,-12,62,'#fff','center',12,800,c,'italic');text(`เซ็ต ${a.st[0]} : ${a.st[1]}`,0,56,38,'#ffffff','center',8,800,c,'italic');c.restore()}
@@ -5145,7 +5204,7 @@ const nKd=[],nRw=[];
 function netInit(){
  for(const t of[0,1])for(let j=0;j<3;j++){const i=t*3+j,e=nEl('div','nk'),b=nEl('button','np'),c1=nEl('canvas');e.c=c1;e.r=nEl('i','',PH?DIN[j]:POS[j].n);e.b=nEl('b');b.append(c1,e.r,e.b);b.onclick=()=>nCard(i);const u=nEl('div','nu');e.n=nEl('span');e.s=nEl('em');u.append(e.n,e.s);e.o=nEl('button','nmo',PH?'•••':'จัดการ');e.o.setAttribute('aria-label','จัดการช่องนี้');e.o.onclick=()=>nMore(i);e.append(b,u,e.o);nKd[i]=e;$('nTk'+t).append(e)}
  for(const d of RSET){const e=nEl('label','nrw');e.d=d;e.append(nEl('span','',d[1]));const q=e.q=document.createElement('select');q.onchange=()=>{nDo({a:'set',k:d[0],v:+q.value});q.blur();sfx('ui')};e.append(q);nRw.push(e);$('nSe').append(e)}
- $('bNet').onclick=$('pNet').onclick=nOpen;$('nX').onclick=nClose;$('nNm').onchange=e=>{const v=cleanNm(e.target.value);if(v){S.nm=v;save()}e.target.value=S.nm};$('nNr').onclick=()=>{S.nm=vp(NN1)+vp(NN2);$('nNm').value=S.nm;save();sfx('ui')};
+ $('nCk').onclick=()=>{sfx('ui');nChk()};$('bNet').onclick=$('pNet').onclick=nOpen;$('nX').onclick=nClose;$('nNm').onchange=e=>{const v=cleanNm(e.target.value);if(v){S.nm=v;save()}e.target.value=S.nm};$('nNr').onclick=()=>{S.nm=vp(NN1)+vp(NN2);$('nNm').value=S.nm;save();sfx('ui')};
  for(const b of $('nMk').children)b.onclick=()=>{S.rset={...RS0,...S.rset,mode:b.dataset.mode};roomHost()};for(const b of $('nMd').children)b.onclick=()=>nDo({a:'set',k:'mode',v:b.dataset.v});
  const jn=()=>{const v=$('nCi').value.replace(/\D/g,'');if(v.length===6){$('nCi').blur();audio();roomJoin(v);$('nCi').value=''}else nToast('รหัสห้องมี 6 ตัวเลข')};$('nCi').oninput=e=>{const v=e.target.value.replace(/\D/g,'').slice(0,6);e.target.value=v.length>3?v.slice(0,3)+' '+v.slice(3):v;if(v.length===6)jn()};$('nCi').onkeydown=e=>{if(e.key==='Enter')jn()};$('nJn').onclick=jn;
  $('nSi').onclick=$('nCn').onclick=nShare;$('nSk').onclick=()=>nSheet();$('nSh').onclick=e=>{if(e.target===$('nSh'))nSheet()};$('nRe').onclick=()=>{const c=RM&&RM.code;if(c)roomJoin(c)};
@@ -5158,7 +5217,7 @@ function netInit(){
  document.addEventListener('visibilitychange',()=>{const v=document.hidden;if(!RM)return;const lv=NW&&NW.on&&RM.st==='play'&&RM.peers.length>1;if(v)RM.hidT=Date.now();else rWake(Date.now()-(RM.hidT||0));if(RM&&RM.host)rAll(v&&PH&&lv?{t:'hand'}:{t:'awy',v:v&&PH?1:0});nHid(v)}); // โฮสต์บนมือถือสลับแอปกลางแมตช์: ให้เพื่อนรับช่วงทันที เกมไม่ค้าง
  addEventListener('keydown',e=>{if(!NW||!NW.on||e.repeat||shown('box')||/INPUT|SELECT/.test(e.target.tagName))return;const k=/^Digit([1-8])$/.exec(e.code);if(k)nDo({a:'em',i:k[1]-1})})}
 /* แท็บถูกซ่อน (คอม): ใช้นาฬิกาของ worker เดินเกมต่อ คนอื่นจะได้ไม่ค้าง */
-let nWk=null,nHp=0;function nHid(v){if(PH)return;if(v&&NW&&NW.on){if(!nWk)try{nWk=new Worker(URL.createObjectURL(new Blob(['setInterval(()=>postMessage(0),16)'],{type:'text/javascript'})));nHp=performance.now();nWk.onmessage=()=>{const t=performance.now(),d=(t-nHp)/1000;nHp=t;if(document.hidden&&NW&&NW.on)nFrame(Math.min(.25,d),1)}}catch(e){}}else if(nWk){nWk.terminate();nWk=null}}
+let nWk=null,nFt=0;function nHid(){const on=!!(NW&&NW.on&&RM);if(on&&!nWk)try{nWk=new Worker(URL.createObjectURL(new Blob(['setInterval(()=>postMessage(0),16)'],{type:'text/javascript'})));nWk.onmessage=()=>{const t=performance.now(),d=t-nFt;if(!NW||!NW.on||!RM||d<(document.hidden?14:60)||PH&&document.hidden)return;prev=t;nFrame(Math.min(.25,d/1000),1)}}catch(e){nWk=null}else if(!on&&nWk){nWk.terminate();nWk=null}}
 /* ---------- การตั้งค่าและปุ่มควบคุม ---------- */
 const $=i=>document.getElementById(i);
 const DEV={ai:'AI',...(PH?{tp:'แตะจอ'}:{}),k1:'คีย์บอร์ด 1',k2:'คีย์บอร์ด 2',g0:'จอย 1',g1:'จอย 2',g2:'จอย 3',g3:'จอย 4'};
@@ -5341,7 +5400,7 @@ for(const k of['bSnd','xSnd'])$(k).onclick=e=>{S.vs=nx(VS());audio();vol();lab()
 $('xEye').onclick=e=>{S.eye=[1,2,0][S.eye];setEye(S.eye);lab();save();sfx('ui');e.currentTarget.blur()};
 for(const k of['bMus','xMus'])$(k).onclick=e=>{S.vm=nx(VM());audio();vol();lab();save();e.currentTarget.blur()};
 for(const k of['bFull','xFull'])$(k).onclick=e=>{e.currentTarget.blur();const p=document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.();p?.catch?.(()=>{})};
-if(/debug/.test(location.hash))window.T={RMG:()=>RM,nDo,roomHost,roomJoin,roomLeave,rDrop,rTake,nFrame,nPkt,nResync,evPush,NCF,qSave,qLoad,nSnap,nLoad,nBegin,nTick,nEnc,nHash,NIO,seedR,getR,simTick,NWG:()=>NW,LVM,PH,openPick,TI,smart,tcHot,TBN,tpP,phFit,EDGE:edge,WW:()=>[W,WX,ROT,PSW,PSH,cv.width,cv.height,QL],setEye,EYE,muzzle,autoServe,shockLeg,cadSet:v=>{cad=v},OUTN:()=>FIN,ART,ARTS,loadArt,loadSmall,artOk,porAt,G,S,CH,AU,bu,GY,NX,HALF,fxTick,fxFire,fxLand,fxReset,camStep,CT,scr,POSE,rig,paint,mini,sfx,mus,audio,ARENA,glass,explode,knock,drive,lob,cond,byId,ofPos,step,setup,startMatch,tick,draw,read,down,edge,useUlt,cutin,fire,clashStep,jumpH,riseT,tAt,zone,chgRate,incoming,peak,land,useArena,paintArena,menu,demo,HOME,AWAY,RIVAL,humans:()=>humans,D,rnd,newRally,box,bump,mash,clearEdges,perkNav,choosePerk,nextStage,runStage,RULE,CLV,setClv,runDone,PERK,BOSS,TIER,PK:()=>G.pks,RAID,rdCast,rdBreak,rdAn,rdHp,rdUni,bossPose,BP,CTT:CT};
+if(/debug/.test(location.hash))window.T={RMG:()=>RM,nDo,roomHost,roomJoin,roomLeave,rDrop,rTake,nFrame,nPkt,nResync,evPush,NCF,tnAll,tnProbe,tnL:()=>tnL,qSave,qLoad,nSnap,nLoad,nBegin,nTick,nEnc,nHash,NIO,seedR,getR,simTick,NWG:()=>NW,LVM,PH,openPick,TI,smart,tcHot,TBN,tpP,phFit,EDGE:edge,WW:()=>[W,WX,ROT,PSW,PSH,cv.width,cv.height,QL],setEye,EYE,muzzle,autoServe,shockLeg,cadSet:v=>{cad=v},OUTN:()=>FIN,ART,ARTS,loadArt,loadSmall,artOk,porAt,G,S,CH,AU,bu,GY,NX,HALF,fxTick,fxFire,fxLand,fxReset,camStep,CT,scr,POSE,rig,paint,mini,sfx,mus,audio,ARENA,glass,explode,knock,drive,lob,cond,byId,ofPos,step,setup,startMatch,tick,draw,read,down,edge,useUlt,cutin,fire,clashStep,jumpH,riseT,tAt,zone,chgRate,incoming,peak,land,useArena,paintArena,menu,demo,HOME,AWAY,RIVAL,humans:()=>humans,D,rnd,newRally,box,bump,mash,clearEdges,perkNav,choosePerk,nextStage,runStage,RULE,CLV,setClv,runDone,PERK,BOSS,TIER,PK:()=>G.pks,RAID,rdCast,rdBreak,rdAn,rdHp,rdUni,bossPose,BP,CTT:CT};
 if(PH)phInit();netInit();useArena(0);fit();lab();demo();if(!PH)for(const id of S.ch)loadArt(id);else for(const id of S.ch)loadSmall(id);menu();if(!PH)loadAllArt();document.fonts?.ready.then(()=>{paintArena(AR.i);for(const k in drawn)delete drawn[k];for(const k of document.querySelectorAll('#pl canvas'))k.__k='';menu()});requestAnimationFrame(frame);for(const e of['pointerdown','keydown'])addEventListener(e,()=>audio());
 // หน้าโหลดใหม่กลางแมตช์ (มีเวอร์ชันใหม่): เก็บแต้มและเกจไว้ แล้วเริ่มต่อแบบพักเกม
 try{const h=window.claude?.hot;h?.snapshot?.(()=>G.live&&!G.train?{m:{s:G.score,v:G.srv,r:G.rot,g:G.ps.map(p=>p.g),st:G.ps.map(p=>p.st)}}:{});
