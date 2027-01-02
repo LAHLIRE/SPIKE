@@ -1,5 +1,5 @@
 // เก็บไฟล์เกมไว้ในเครื่อง เปิดครั้งต่อไปเร็วและเล่นคนเดียวตอนไม่มีเน็ตได้
-const V='spike-7c2a038c4f',CORE=["./", "app.webmanifest", "icon-192.png", "audio/audio.json", "audio/sfx.mp3", "audio/menu.mp3", "art/small.js"];
+const V='spike-8a3b3aaf4f',CORE=["./", "app.webmanifest", "icon-192.png", "audio/audio.json", "audio/sfx.mp3", "audio/menu.mp3", "art/small.js"];
 addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'})))).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==V&&n.startsWith('spike-')).map(n=>caches.delete(n)))).then(()=>clients.claim())));
 addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin||u.pathname.endsWith('/net.json'))return;
